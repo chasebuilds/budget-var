@@ -277,6 +277,10 @@ mapping order and the unmapped report, trial balance vs GL equivalence, xlsx for
 self-contained HTML report, and the CLI end to end. CI runs ruff and pytest on Ubuntu and Windows with
 Python 3.11 and 3.14.
 
+## Related projects
+
+- [cost-alloc](https://github.com/chasebuilds/cost-alloc): cloud cost allocation and showback from billing exports
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
