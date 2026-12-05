@@ -281,6 +281,7 @@ Python 3.11 and 3.14.
 
 - [cost-alloc](https://github.com/chasebuilds/cost-alloc): cloud cost allocation and showback from billing exports
 - [loan-amort](https://github.com/chasebuilds/loan-amort): loan amortization schedules and covenant tests
+- [grant-track](https://github.com/chasebuilds/grant-track): grant and restricted fund tracker for nonprofits
 
 ## License
 
