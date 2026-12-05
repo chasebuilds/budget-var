@@ -1,0 +1,19 @@
+Account,Name,Type,Group
+4000,Product revenue: kettles,revenue,Product revenue
+4010,Product revenue: mugs,revenue,Product revenue
+4100,Service revenue,revenue,Services
+5000,COGS: kettles,cogs,Cost of goods
+5010,COGS: mugs,cogs,Cost of goods
+5100,Shipping and fulfillment,cogs,Fulfillment
+6000,Salaries and wages,opex,Payroll
+6010,Payroll taxes and benefits,opex,Payroll
+6100,Marketing and advertising,opex,Marketing
+6110,Trade shows,opex,Marketing
+6200,Rent,opex,Facilities
+6210,Utilities,opex,Facilities
+6300,Software and subscriptions,opex,General and admin
+6310,Professional fees,opex,General and admin
+6320,Office supplies,opex,General and admin
+6330,Travel,opex,General and admin
+7000,Interest income,other_income,Other
+7100,Interest expense,other_expense,Other

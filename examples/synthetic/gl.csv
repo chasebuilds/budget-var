@@ -1,0 +1,998 @@
+Posting Date,Account,Account Name,Description,Vendor,Debit,Credit
+2024-01-01,4010,Product revenue: mugs,Product revenue: mugs Jan 24,Online store batch,,15378.69
+2024-01-01,6110,Trade shows,Trade shows Jan 24,Demo Trade Fairs,801.24,
+2024-01-02,4100,Service revenue,Service revenue Jan 24,Service plans: Customer E220,,8884.76
+2024-01-02,5010,COGS: mugs,COGS: mugs Jan 24,Example Ceramics Co,11209.59,
+2024-01-02,7000,Interest income,Interest income Jan 24,Example Savings Bank,,105.95
+2024-01-03,4000,Product revenue: kettles,Product revenue: kettles Jan 24,Online store batch,,15986.70
+2024-01-03,6000,Salaries and wages,Salaries and wages Jan 24,Payroll run,22909.27,
+2024-01-03,6200,Rent,Rent Jan 24,Example Property Holdings,7500.00,
+2024-01-03,6300,Software and subscriptions,Software and subscriptions Jan 24,Mock Accounting Software,754.27,
+2024-01-04,5100,Shipping and fulfillment,Shipping and fulfillment Jan 24,Placeholder Freight,4909.38,
+2024-01-04,6320-OFF,Office supplies,Office supplies Jan 24,Test Office Mart,673.96,
+2024-01-05,6210,Utilities,Utilities Jan 24,Sample Water Utility,931.18,
+2024-01-06,6110,Trade shows,Trade shows Jan 24,Fictional Booth Builders,542.05,
+2024-01-06,6310,Professional fees,Professional fees Jan 24,Sample CPA Group,1246.80,
+2024-01-07,4100,Service revenue,Service revenue Jan 24,Service plans: Customer D101,,4014.29
+2024-01-10,6010,Payroll taxes and benefits,Payroll taxes and benefits Jan 24,Payroll run taxes,1430.79,
+2024-01-10,6330,Travel,Travel Jan 24,Placeholder Hotels,711.99,
+2024-01-12,5000,COGS: kettles,COGS: kettles Jan 24,Sample Kettle Works,12105.80,
+2024-01-12,6310,Professional fees,Professional fees Jan 24,Mock Legal LLP,1009.31,
+2024-01-14,6010,Payroll taxes and benefits,Payroll taxes and benefits Jan 24,Example Benefits Plan,2968.95,
+2024-01-14,6100-01,Marketing and advertising,Marketing and advertising Jan 24,Sample Ads Network,2987.23,
+2024-01-15,4000,Product revenue: kettles,Product revenue: kettles Jan 24,Wholesale: Customer B204,,18988.74
+2024-01-17,4000,Product revenue: kettles,Product revenue: kettles Jan 24,Wholesale: Customer A017,,18964.25
+2024-01-20,5000,COGS: kettles,COGS: kettles Jan 24,Placeholder Metals Ltd,9287.48,
+2024-01-20,7100,Interest expense,Interest expense Jan 24,Example Savings Bank,962.83,
+2024-01-21,4010,Product revenue: mugs,Product revenue: mugs Jan 24,Wholesale: Customer C311,,13069.76
+2024-01-21,6100-01,Marketing and advertising,Marketing and advertising Jan 24,Pretend Print Shop,2500.80,
+2024-01-22,5100,Shipping and fulfillment,Shipping and fulfillment Jan 24,Demo Parcel Service,4844.15,
+2024-01-25,6210,Utilities,Utilities Jan 24,Fictional Power and Light,1093.21,
+2024-01-26,6300,Software and subscriptions,Software and subscriptions Jan 24,Example Cloud Tools,1838.27,
+2024-01-26,6330,Travel,Travel Jan 24,Pretend Airlines,1774.22,
+2024-01-27,4100,Service revenue,Service revenue Jan 24,Repairs counter,,5064.27
+2024-01-28,6100-02,Marketing and advertising,Marketing and advertising Jan 24,Mock Social Platform,2385.23,
+2024-02-01,6210,Utilities,Utilities Feb 24,Sample Water Utility,981.58,
+2024-02-02,4100,Service revenue,Service revenue Feb 24,Service plans: Customer E220,,8190.59
+2024-02-02,6110,Trade shows,Trade shows Feb 24,Demo Trade Fairs,651.40,
+2024-02-03,6110,Trade shows,Trade shows Feb 24,Fictional Booth Builders,450.41,
+2024-02-05,6330,Travel,Travel Feb 24,Placeholder Hotels,745.22,
+2024-02-06,4000,Product revenue: kettles,Product revenue: kettles Feb 24,Online store batch,,13930.16
+2024-02-06,5100,Shipping and fulfillment,Shipping and fulfillment Feb 24,Demo Parcel Service,4504.73,
+2024-02-07,4010,Product revenue: mugs,Product revenue: mugs Feb 24,Online store batch,,14719.82
+2024-02-07,6300,Software and subscriptions,Software and subscriptions Feb 24,Mock Accounting Software,762.33,
+2024-02-08,5010,COGS: mugs,COGS: mugs Feb 24,Example Ceramics Co,10134.05,
+2024-02-09,6330,Travel,Travel Feb 24,Pretend Airlines,1734.06,
+2024-02-12,6100-01,Marketing and advertising,Marketing and advertising Feb 24,Mock Social Platform,2251.10,
+2024-02-12,6100-02,Marketing and advertising,Marketing and advertising Feb 24,Sample Ads Network,3133.35,
+2024-02-12,6320-OFF,Office supplies,Office supplies Feb 24,Test Office Mart,814.68,
+2024-02-13,4010,Product revenue: mugs,Product revenue: mugs Feb 24,Wholesale: Customer C311,,11474.95
+2024-02-13,6210,Utilities,Utilities Feb 24,Fictional Power and Light,1033.52,
+2024-02-16,6000,Salaries and wages,Salaries and wages Feb 24,Payroll run,22797.28,
+2024-02-16,7000,Interest income,Interest income Feb 24,Example Savings Bank,,128.80
+2024-02-17,5100,Shipping and fulfillment,Shipping and fulfillment Feb 24,Placeholder Freight,4228.97,
+2024-02-17,6200,Rent,Rent Feb 24,Example Property Holdings,7500.00,
+2024-02-18,5000,COGS: kettles,COGS: kettles Feb 24,Sample Kettle Works,9802.76,
+2024-02-20,4000,Product revenue: kettles,Product revenue: kettles Feb 24,Wholesale: Customer A017,,16165.07
+2024-02-20,4000,Product revenue: kettles,Product revenue: kettles Feb 24,Wholesale: Customer B204,,17118.05
+2024-02-20,7100,Interest expense,Interest expense Feb 24,Example Savings Bank,927.08,
+2024-02-21,5000,COGS: kettles,COGS: kettles Feb 24,Placeholder Metals Ltd,8679.65,
+2024-02-22,4100,Service revenue,Service revenue Feb 24,Repairs counter,,4951.13
+2024-02-22,6310,Professional fees,Professional fees Feb 24,Sample CPA Group,4717.48,
+2024-02-24,4100,Service revenue,Service revenue Feb 24,Service plans: Customer D101,,3962.64
+2024-02-25,6010,Payroll taxes and benefits,Payroll taxes and benefits Feb 24,Payroll run taxes,1313.52,
+2024-02-26,6100-02,Marketing and advertising,Marketing and advertising Feb 24,Pretend Print Shop,2308.83,
+2024-02-26,6310,Professional fees,Professional fees Feb 24,Mock Legal LLP,3759.59,
+2024-02-27,6010,Payroll taxes and benefits,Payroll taxes and benefits Feb 24,Example Benefits Plan,3028.57,
+2024-02-27,6300,Software and subscriptions,Software and subscriptions Feb 24,Example Cloud Tools,1963.83,
+2024-03-01,6100-01,Marketing and advertising,Marketing and advertising Mar 24,Pretend Print Shop,2587.32,
+2024-03-02,5100,Shipping and fulfillment,Shipping and fulfillment Mar 24,Placeholder Freight,4899.15,
+2024-03-02,6320-OFF,Office supplies,Office supplies Mar 24,Test Office Mart,735.77,
+2024-03-02,7000,Interest income,Interest income Mar 24,Example Savings Bank,,135.60
+2024-03-04,6110,Trade shows,Trade shows Mar 24,Demo Trade Fairs,7147.57,
+2024-03-04,6300,Software and subscriptions,Software and subscriptions Mar 24,Mock Accounting Software,756.98,
+2024-03-05,6210,Utilities,Utilities Mar 24,Sample Water Utility,763.53,
+2024-03-05,6300,Software and subscriptions,Software and subscriptions Mar 24,Example Cloud Tools,2090.38,
+2024-03-06,4000,Product revenue: kettles,Product revenue: kettles Mar 24,Online store batch,,19703.22
+2024-03-08,6010,Payroll taxes and benefits,Payroll taxes and benefits Mar 24,Payroll run taxes,1362.90,
+2024-03-08,6330,Travel,Travel Mar 24,Placeholder Hotels,560.58,
+2024-03-09,4100,Service revenue,Service revenue Mar 24,Service plans: Customer E220,,9006.76
+2024-03-10,6010,Payroll taxes and benefits,Payroll taxes and benefits Mar 24,Example Benefits Plan,2893.81,
+2024-03-10,6200,Rent,Rent Mar 24,Example Property Holdings,7500.00,
+2024-03-12,5000,COGS: kettles,COGS: kettles Mar 24,Placeholder Metals Ltd,11322.14,
+2024-03-13,4000,Product revenue: kettles,Product revenue: kettles Mar 24,Wholesale: Customer B204,,21453.21
+2024-03-13,6310,Professional fees,Professional fees Mar 24,Sample CPA Group,3363.72,
+2024-03-13,7100,Interest expense,Interest expense Mar 24,Example Savings Bank,930.76,
+2024-03-15,5010,COGS: mugs,COGS: mugs Mar 24,Example Ceramics Co,12435.28,
+2024-03-16,6100-01,Marketing and advertising,Marketing and advertising Mar 24,Sample Ads Network,3312.06,
+2024-03-16,6210,Utilities,Utilities Mar 24,Fictional Power and Light,809.17,
+2024-03-18,6110,Trade shows,Trade shows Mar 24,Fictional Booth Builders,5119.73,
+2024-03-19,5000,COGS: kettles,COGS: kettles Mar 24,Sample Kettle Works,12347.29,
+2024-03-20,6100-01,Marketing and advertising,Marketing and advertising Mar 24,Mock Social Platform,2516.14,
+2024-03-20,6330,Travel,Travel Mar 24,Pretend Airlines,1471.04,
+2024-03-21,4010,Product revenue: mugs,Product revenue: mugs Mar 24,Wholesale: Customer C311,,14011.66
+2024-03-22,4000,Product revenue: kettles,Product revenue: kettles Mar 24,Wholesale: Customer A017,,19689.13
+2024-03-23,4100,Service revenue,Service revenue Mar 24,Service plans: Customer D101,,4517.56
+2024-03-24,4100,Service revenue,Service revenue Mar 24,Repairs counter,,5390.73
+2024-03-25,4010,Product revenue: mugs,Product revenue: mugs Mar 24,Online store batch,,17630.80
+2024-03-26,6310,Professional fees,Professional fees Mar 24,Mock Legal LLP,2398.15,
+2024-03-27,5100,Shipping and fulfillment,Shipping and fulfillment Mar 24,Demo Parcel Service,5738.05,
+2024-03-28,6000,Salaries and wages,Salaries and wages Mar 24,Payroll run,22657.65,
+2024-04-01,4000,Product revenue: kettles,Product revenue: kettles Apr 24,Online store batch,,19688.70
+2024-04-01,6310,Professional fees,Professional fees Apr 24,Sample CPA Group,1244.94,
+2024-04-02,5010,COGS: mugs,COGS: mugs Apr 24,Example Ceramics Co,12980.94,
+2024-04-02,6300,Software and subscriptions,Software and subscriptions Apr 24,Example Cloud Tools,2030.39,
+2024-04-03,6330,Travel,Travel Apr 24,Pretend Airlines,1863.51,
+2024-04-04,5000,COGS: kettles,COGS: kettles Apr 24,Placeholder Metals Ltd,11924.12,
+2024-04-04,6300,Software and subscriptions,Software and subscriptions Apr 24,Mock Accounting Software,769.13,
+2024-04-05,4000,Product revenue: kettles,Product revenue: kettles Apr 24,Wholesale: Customer A017,,20016.36
+2024-04-05,6310,Professional fees,Professional fees Apr 24,Mock Legal LLP,991.55,
+2024-04-06,5000,COGS: kettles,COGS: kettles Apr 24,Sample Kettle Works,13264.55,
+2024-04-06,6100-02,Marketing and advertising,Marketing and advertising Apr 24,Mock Social Platform,2742.02,
+2024-04-07,4000,Product revenue: kettles,Product revenue: kettles Apr 24,Wholesale: Customer B204,,23914.81
+2024-04-07,6100-02,Marketing and advertising,Marketing and advertising Apr 24,Pretend Print Shop,2812.98,
+2024-04-07,6210,Utilities,Utilities Apr 24,Fictional Power and Light,632.81,
+2024-04-07,6330,Travel,Travel Apr 24,Placeholder Hotels,716.35,
+2024-04-07,7100,Interest expense,Interest expense Apr 24,Example Savings Bank,909.13,
+2024-04-08,6100-01,Marketing and advertising,Marketing and advertising Apr 24,Sample Ads Network,3336.73,
+2024-04-09,6010,Payroll taxes and benefits,Payroll taxes and benefits Apr 24,Payroll run taxes,1336.85,
+2024-04-10,4010,Product revenue: mugs,Product revenue: mugs Apr 24,Online store batch,,18843.98
+2024-04-10,4010,Product revenue: mugs,Product revenue: mugs Apr 24,Wholesale: Customer C311,,14704.68
+2024-04-13,4100,Service revenue,Service revenue Apr 24,Service plans: Customer E220,,8247.08
+2024-04-14,6200,Rent,Rent Apr 24,Example Property Holdings,7500.00,
+2024-04-16,6110,Trade shows,Trade shows Apr 24,Fictional Booth Builders,544.19,
+2024-04-18,4100,Service revenue,Service revenue Apr 24,Service plans: Customer D101,,3979.68
+2024-04-18,6000,Salaries and wages,Salaries and wages Apr 24,Payroll run,22436.85,
+2024-04-20,6210,Utilities,Utilities Apr 24,Sample Water Utility,534.63,
+2024-04-21,6010,Payroll taxes and benefits,Payroll taxes and benefits Apr 24,Example Benefits Plan,2934.26,
+2024-04-21,6320-OFF,Office supplies,Office supplies Apr 24,Test Office Mart,369.70,
+2024-04-23,5100,Shipping and fulfillment,Shipping and fulfillment Apr 24,Placeholder Freight,5403.29,
+2024-04-23,5100,Shipping and fulfillment,Shipping and fulfillment Apr 24,Demo Parcel Service,6169.16,
+2024-04-24,4100,Service revenue,Service revenue Apr 24,Repairs counter,,4696.41
+2024-04-25,7000,Interest income,Interest income Apr 24,Example Savings Bank,,138.52
+2024-04-28,6110,Trade shows,Trade shows Apr 24,Demo Trade Fairs,818.30,
+2024-05-01,5000,COGS: kettles,COGS: kettles May 24,Sample Kettle Works,15029.17,
+2024-05-01,5000,COGS: kettles,COGS: kettles May 24,Placeholder Metals Ltd,11863.29,
+2024-05-01,6010,Payroll taxes and benefits,Payroll taxes and benefits May 24,Example Benefits Plan,2948.91,
+2024-05-04,5010,COGS: mugs,COGS: mugs May 24,Example Ceramics Co,13851.31,
+2024-05-04,6200,Rent,Rent May 24,Example Property Holdings,7500.00,
+2024-05-05,6320-OFF,Office supplies,Office supplies May 24,Test Office Mart,613.53,
+2024-05-05,6330,Travel,Travel May 24,Pretend Airlines,998.84,
+2024-05-05,7100,Interest expense,Interest expense May 24,Example Savings Bank,908.70,
+2024-05-06,6100-02,Marketing and advertising,Marketing and advertising May 24,Sample Ads Network,3335.66,
+2024-05-10,4010,Product revenue: mugs,Product revenue: mugs May 24,Wholesale: Customer C311,,17699.87
+2024-05-10,4100,Service revenue,Service revenue May 24,Service plans: Customer D101,,3535.02
+2024-05-10,6000,Salaries and wages,Salaries and wages May 24,Payroll run,22796.24,
+2024-05-10,6010,Payroll taxes and benefits,Payroll taxes and benefits May 24,Payroll run taxes,1372.45,
+2024-05-11,4100,Service revenue,Service revenue May 24,Repairs counter,,4528.08
+2024-05-13,6300,Software and subscriptions,Software and subscriptions May 24,Example Cloud Tools,1981.98,
+2024-05-13,6310,Professional fees,Professional fees May 24,Sample CPA Group,1290.66,
+2024-05-14,6300,Software and subscriptions,Software and subscriptions May 24,Mock Accounting Software,806.69,
+2024-05-14,6310,Professional fees,Professional fees May 24,Mock Legal LLP,964.57,
+2024-05-15,7000,Interest income,Interest income May 24,Example Savings Bank,,93.66
+2024-05-16,4000,Product revenue: kettles,Product revenue: kettles May 24,Wholesale: Customer B204,,26068.35
+2024-05-18,6210,Utilities,Utilities May 24,Fictional Power and Light,583.29,
+2024-05-19,5100,Shipping and fulfillment,Shipping and fulfillment May 24,Placeholder Freight,6229.00,
+2024-05-19,6100-02,Marketing and advertising,Marketing and advertising May 24,Mock Social Platform,2556.54,
+2024-05-21,4010,Product revenue: mugs,Product revenue: mugs May 24,Online store batch,,18411.39
+2024-05-21,6210,Utilities,Utilities May 24,Sample Water Utility,555.41,
+2024-05-22,6330,Travel,Travel May 24,Placeholder Hotels,380.25,
+2024-05-23,4100,Service revenue,Service revenue May 24,Service plans: Customer E220,,7536.37
+2024-05-23,5100,Shipping and fulfillment,Shipping and fulfillment May 24,Demo Parcel Service,6208.18,
+2024-05-23,6110,Trade shows,Trade shows May 24,Fictional Booth Builders,473.03,
+2024-05-26,4000,Product revenue: kettles,Product revenue: kettles May 24,Online store batch,,20791.88
+2024-05-27,4000,Product revenue: kettles,Product revenue: kettles May 24,Wholesale: Customer A017,,21502.13
+2024-05-27,6100-02,Marketing and advertising,Marketing and advertising May 24,Pretend Print Shop,2907.89,
+2024-05-27,6110,Trade shows,Trade shows May 24,Demo Trade Fairs,750.54,
+2024-06-01,5100,Shipping and fulfillment,Shipping and fulfillment Jun 24,Demo Parcel Service,6399.52,
+2024-06-04,6210,Utilities,Utilities Jun 24,Fictional Power and Light,630.49,
+2024-06-04,7000,Interest income,Interest income Jun 24,Example Savings Bank,,122.39
+2024-06-05,6010,Payroll taxes and benefits,Payroll taxes and benefits Jun 24,Example Benefits Plan,2966.69,
+2024-06-06,4010,Product revenue: mugs,Product revenue: mugs Jun 24,Wholesale: Customer C311,,15586.48
+2024-06-06,4100,Service revenue,Service revenue Jun 24,Service plans: Customer E220,,6171.97
+2024-06-06,6330,Travel,Travel Jun 24,Placeholder Hotels,720.62,
+2024-06-07,4000,Product revenue: kettles,Product revenue: kettles Jun 24,Online store batch,,20119.98
+2024-06-07,4100,Service revenue,Service revenue Jun 24,Repairs counter,,4137.22
+2024-06-08,6210,Utilities,Utilities Jun 24,Sample Water Utility,584.65,
+2024-06-09,6300,Software and subscriptions,Software and subscriptions Jun 24,Example Cloud Tools,1986.63,
+2024-06-09,6330,Travel,Travel Jun 24,Pretend Airlines,2144.43,
+2024-06-10,4000,Product revenue: kettles,Product revenue: kettles Jun 24,Wholesale: Customer A017,,22522.41
+2024-06-10,5000,COGS: kettles,COGS: kettles Jun 24,Sample Kettle Works,14047.84,
+2024-06-13,6320-OFF,Office supplies,Office supplies Jun 24,Test Office Mart,672.46,
+2024-06-14,5000,COGS: kettles,COGS: kettles Jun 24,Placeholder Metals Ltd,11489.41,
+2024-06-14,6000,Salaries and wages,Salaries and wages Jun 24,Payroll run,22769.27,
+2024-06-15,5100,Shipping and fulfillment,Shipping and fulfillment Jun 24,Placeholder Freight,5441.14,
+2024-06-15,6010,Payroll taxes and benefits,Payroll taxes and benefits Jun 24,Payroll run taxes,1371.32,
+2024-06-15,6200,Rent,Rent Jun 24,Example Property Holdings,7500.00,
+2024-06-16,6300,Software and subscriptions,Software and subscriptions Jun 24,Mock Accounting Software,792.22,
+2024-06-17,6310,Professional fees,Professional fees Jun 24,Mock Legal LLP,823.13,
+2024-06-20,4010,Product revenue: mugs,Product revenue: mugs Jun 24,Online store batch,,18730.99
+2024-06-21,5010,COGS: mugs,COGS: mugs Jun 24,Example Ceramics Co,13686.67,
+2024-06-21,6310,Professional fees,Professional fees Jun 24,Sample CPA Group,1275.88,
+2024-06-22,6110,Trade shows,Trade shows Jun 24,Fictional Booth Builders,462.80,
+2024-06-23,6100-02,Marketing and advertising,Marketing and advertising Jun 24,Mock Social Platform,2453.61,
+2024-06-23,7100,Interest expense,Interest expense Jun 24,Example Savings Bank,933.38,
+2024-06-24,4000,Product revenue: kettles,Product revenue: kettles Jun 24,Wholesale: Customer B204,,21604.38
+2024-06-24,4100,Service revenue,Service revenue Jun 24,Service plans: Customer D101,,2926.01
+2024-06-25,6110,Trade shows,Trade shows Jun 24,Demo Trade Fairs,687.33,
+2024-06-28,6100-01,Marketing and advertising,Marketing and advertising Jun 24,Pretend Print Shop,2806.02,
+2024-06-28,6100-02,Marketing and advertising,Marketing and advertising Jun 24,Sample Ads Network,3305.21,
+2024-07-01,6320-OFF,Office supplies,Office supplies Jul 24,Test Office Mart,801.96,
+2024-07-03,4100,Service revenue,Service revenue Jul 24,Service plans: Customer D101,,3065.39
+2024-07-04,4010,Product revenue: mugs,Product revenue: mugs Jul 24,Online store batch,,17956.20
+2024-07-05,6000,Salaries and wages,Salaries and wages Jul 24,Payroll run,22913.18,
+2024-07-06,5010,COGS: mugs,COGS: mugs Jul 24,Example Ceramics Co,13573.90,
+2024-07-07,4000,Product revenue: kettles,Product revenue: kettles Jul 24,Wholesale: Customer B204,,23727.28
+2024-07-09,6100-02,Marketing and advertising,Marketing and advertising Jul 24,Pretend Print Shop,2511.45,
+2024-07-10,6300,Software and subscriptions,Software and subscriptions Jul 24,Mock Accounting Software,730.04,
+2024-07-10,6330,Travel,Travel Jul 24,Pretend Airlines,1647.87,
+2024-07-11,6210,Utilities,Utilities Jul 24,Fictional Power and Light,770.26,
+2024-07-11,6310,Professional fees,Professional fees Jul 24,Mock Legal LLP,795.95,
+2024-07-12,6300,Software and subscriptions,Software and subscriptions Jul 24,Example Cloud Tools,1973.65,
+2024-07-13,5000,COGS: kettles,COGS: kettles Jul 24,Sample Kettle Works,14285.17,
+2024-07-14,4000,Product revenue: kettles,Product revenue: kettles Jul 24,Wholesale: Customer A017,,21679.09
+2024-07-14,4100,Service revenue,Service revenue Jul 24,Service plans: Customer E220,,6759.71
+2024-07-15,6010,Payroll taxes and benefits,Payroll taxes and benefits Jul 24,Example Benefits Plan,3000.33,
+2024-07-15,7100,Interest expense,Interest expense Jul 24,Example Savings Bank,871.03,
+2024-07-16,5100,Shipping and fulfillment,Shipping and fulfillment Jul 24,Demo Parcel Service,5831.50,
+2024-07-16,6100-02,Marketing and advertising,Marketing and advertising Jul 24,Sample Ads Network,3012.89,
+2024-07-16,6110,Trade shows,Trade shows Jul 24,Fictional Booth Builders,517.57,
+2024-07-16,6210,Utilities,Utilities Jul 24,Sample Water Utility,711.90,
+2024-07-17,4000,Product revenue: kettles,Product revenue: kettles Jul 24,Online store batch,,20274.29
+2024-07-17,6310,Professional fees,Professional fees Jul 24,Sample CPA Group,1220.12,
+2024-07-19,4100,Service revenue,Service revenue Jul 24,Repairs counter,,3792.65
+2024-07-20,6330,Travel,Travel Jul 24,Placeholder Hotels,615.03,
+2024-07-21,4010,Product revenue: mugs,Product revenue: mugs Jul 24,Wholesale: Customer C311,,16458.08
+2024-07-22,6110,Trade shows,Trade shows Jul 24,Demo Trade Fairs,733.16,
+2024-07-26,5000,COGS: kettles,COGS: kettles Jul 24,Placeholder Metals Ltd,12076.24,
+2024-07-26,5100,Shipping and fulfillment,Shipping and fulfillment Jul 24,Placeholder Freight,6261.85,
+2024-07-26,6010,Payroll taxes and benefits,Payroll taxes and benefits Jul 24,Payroll run taxes,1380.70,
+2024-07-26,6100-01,Marketing and advertising,Marketing and advertising Jul 24,Mock Social Platform,2269.80,
+2024-07-26,6200,Rent,Rent Jul 24,Example Property Holdings,7500.00,
+2024-07-28,7000,Interest income,Interest income Jul 24,Example Savings Bank,,113.02
+2024-08-02,6110,Trade shows,Trade shows Aug 24,Demo Trade Fairs,641.17,
+2024-08-02,6300,Software and subscriptions,Software and subscriptions Aug 24,Example Cloud Tools,2047.43,
+2024-08-02,7000,Interest income,Interest income Aug 24,Example Savings Bank,,117.73
+2024-08-03,6010,Payroll taxes and benefits,Payroll taxes and benefits Aug 24,Payroll run taxes,1334.70,
+2024-08-05,5000,COGS: kettles,COGS: kettles Aug 24,Sample Kettle Works,15869.13,
+2024-08-05,6330,Travel,Travel Aug 24,Placeholder Hotels,605.80,
+2024-08-08,5000,COGS: kettles,COGS: kettles Aug 24,Placeholder Metals Ltd,12834.88,
+2024-08-10,6210,Utilities,Utilities Aug 24,Sample Water Utility,702.70,
+2024-08-10,6300,Software and subscriptions,Software and subscriptions Aug 24,Mock Accounting Software,814.88,
+2024-08-11,6200,Rent,Rent Aug 24,Example Property Holdings,7500.00,
+2024-08-11,6330,Travel,Travel Aug 24,Pretend Airlines,1705.85,
+2024-08-12,6000,Salaries and wages,Salaries and wages Aug 24,Payroll run,23129.71,
+2024-08-13,7100,Interest expense,Interest expense Aug 24,Example Savings Bank,885.73,
+2024-08-14,4100,Service revenue,Service revenue Aug 24,Service plans: Customer D101,,3300.29
+2024-08-16,4100,Service revenue,Service revenue Aug 24,Repairs counter,,3854.36
+2024-08-16,6210,Utilities,Utilities Aug 24,Fictional Power and Light,861.79,
+2024-08-17,4010,Product revenue: mugs,Product revenue: mugs Aug 24,Online store batch,,18232.24
+2024-08-17,6100-02,Marketing and advertising,Marketing and advertising Aug 24,Pretend Print Shop,2695.56,
+2024-08-17,6310,Professional fees,Professional fees Aug 24,Mock Legal LLP,879.99,
+2024-08-18,4000,Product revenue: kettles,Product revenue: kettles Aug 24,Online store batch,,24265.64
+2024-08-20,4000,Product revenue: kettles,Product revenue: kettles Aug 24,Wholesale: Customer A017,,23188.07
+2024-08-20,5010,COGS: mugs,COGS: mugs Aug 24,Example Ceramics Co,13869.14,
+2024-08-21,6010,Payroll taxes and benefits,Payroll taxes and benefits Aug 24,Example Benefits Plan,3076.16,
+2024-08-21,6320-OFF,Office supplies,Office supplies Aug 24,Test Office Mart,761.04,
+2024-08-22,4000,Product revenue: kettles,Product revenue: kettles Aug 24,Wholesale: Customer B204,,25449.18
+2024-08-22,5100,Shipping and fulfillment,Shipping and fulfillment Aug 24,Demo Parcel Service,6555.59,
+2024-08-22,6100-02,Marketing and advertising,Marketing and advertising Aug 24,Sample Ads Network,3257.17,
+2024-08-23,5100,Shipping and fulfillment,Shipping and fulfillment Aug 24,Placeholder Freight,5970.53,
+2024-08-23,6110,Trade shows,Trade shows Aug 24,Fictional Booth Builders,461.42,
+2024-08-24,4010,Product revenue: mugs,Product revenue: mugs Aug 24,Wholesale: Customer C311,,17074.09
+2024-08-26,6100-01,Marketing and advertising,Marketing and advertising Aug 24,Mock Social Platform,2258.63,
+2024-08-27,4100,Service revenue,Service revenue Aug 24,Service plans: Customer E220,,6509.23
+2024-08-28,6310,Professional fees,Professional fees Aug 24,Sample CPA Group,1114.11,
+2024-09-01,5100,Shipping and fulfillment,Shipping and fulfillment Sep 24,Placeholder Freight,6672.49,
+2024-09-01,7000,Interest income,Interest income Sep 24,Example Savings Bank,,111.60
+2024-09-04,4100,Service revenue,Service revenue Sep 24,Service plans: Customer D101,,3937.96
+2024-09-05,6110,Trade shows,Trade shows Sep 24,Demo Trade Fairs,8954.18,
+2024-09-05,6210,Utilities,Utilities Sep 24,Sample Water Utility,579.07,
+2024-09-07,4010,Product revenue: mugs,Product revenue: mugs Sep 24,Wholesale: Customer C311,,18231.25
+2024-09-07,6210,Utilities,Utilities Sep 24,Fictional Power and Light,669.68,
+2024-09-08,6300,Software and subscriptions,Software and subscriptions Sep 24,Example Cloud Tools,1906.98,
+2024-09-09,5010,COGS: mugs,COGS: mugs Sep 24,Example Ceramics Co,15235.40,
+2024-09-09,6330,Travel,Travel Sep 24,Pretend Airlines,1581.44,
+2024-09-10,7100,Interest expense,Interest expense Sep 24,Example Savings Bank,859.56,
+2024-09-12,5000,COGS: kettles,COGS: kettles Sep 24,Sample Kettle Works,16909.30,
+2024-09-14,4100,Service revenue,Service revenue Sep 24,Repairs counter,,5107.34
+2024-09-14,6010,Payroll taxes and benefits,Payroll taxes and benefits Sep 24,Payroll run taxes,1407.29,
+2024-09-14,6110,Trade shows,Trade shows Sep 24,Fictional Booth Builders,6446.94,
+2024-09-15,6010,Payroll taxes and benefits,Payroll taxes and benefits Sep 24,Example Benefits Plan,2958.48,
+2024-09-16,6100-02,Marketing and advertising,Marketing and advertising Sep 24,Mock Social Platform,3033.21,
+2024-09-17,6000,Salaries and wages,Salaries and wages Sep 24,Payroll run,22898.91,
+2024-09-18,6100-01,Marketing and advertising,Marketing and advertising Sep 24,Pretend Print Shop,3398.97,
+2024-09-18,6320-OFF,Office supplies,Office supplies Sep 24,Test Office Mart,689.69,
+2024-09-19,5100,Shipping and fulfillment,Shipping and fulfillment Sep 24,Demo Parcel Service,6951.92,
+2024-09-20,4000,Product revenue: kettles,Product revenue: kettles Sep 24,Wholesale: Customer A017,,25229.61
+2024-09-22,6100-01,Marketing and advertising,Marketing and advertising Sep 24,Sample Ads Network,3717.45,
+2024-09-22,6200,Rent,Rent Sep 24,Example Property Holdings,7500.00,
+2024-09-23,4010,Product revenue: mugs,Product revenue: mugs Sep 24,Online store batch,,21056.14
+2024-09-23,6330,Travel,Travel Sep 24,Placeholder Hotels,650.09,
+2024-09-24,6300,Software and subscriptions,Software and subscriptions Sep 24,Mock Accounting Software,864.12,
+2024-09-24,6310,Professional fees,Professional fees Sep 24,Mock Legal LLP,940.13,
+2024-09-24,6310,Professional fees,Professional fees Sep 24,Sample CPA Group,1166.06,
+2024-09-26,4000,Product revenue: kettles,Product revenue: kettles Sep 24,Wholesale: Customer B204,,26532.66
+2024-09-26,5000,COGS: kettles,COGS: kettles Sep 24,Placeholder Metals Ltd,13299.52,
+2024-09-27,4000,Product revenue: kettles,Product revenue: kettles Sep 24,Online store batch,,25265.10
+2024-09-28,4100,Service revenue,Service revenue Sep 24,Service plans: Customer E220,,8223.62
+2024-10-01,5000,COGS: kettles,COGS: kettles Oct 24,Sample Kettle Works,17766.53,
+2024-10-01,6000,Salaries and wages,Salaries and wages Oct 24,Payroll run,22994.98,
+2024-10-01,6210,Utilities,Utilities Oct 24,Fictional Power and Light,644.67,
+2024-10-02,4100,Service revenue,Service revenue Oct 24,Repairs counter,,4924.68
+2024-10-03,6300,Software and subscriptions,Software and subscriptions Oct 24,Example Cloud Tools,2154.16,
+2024-10-06,6320-OFF,Office supplies,Office supplies Oct 24,Test Office Mart,740.59,
+2024-10-07,6310,Professional fees,Professional fees Oct 24,Sample CPA Group,1162.28,
+2024-10-08,5010,COGS: mugs,COGS: mugs Oct 24,Example Ceramics Co,15888.91,
+2024-10-08,6330,Travel,Travel Oct 24,Placeholder Hotels,542.01,
+2024-10-09,4100,Service revenue,Service revenue Oct 24,Service plans: Customer D101,,3868.78
+2024-10-09,6100-02,Marketing and advertising,Marketing and advertising Oct 24,Sample Ads Network,3988.50,
+2024-10-10,4100,Service revenue,Service revenue Oct 24,Service plans: Customer E220,,8755.16
+2024-10-10,6010,Payroll taxes and benefits,Payroll taxes and benefits Oct 24,Example Benefits Plan,2986.10,
+2024-10-10,6110,Trade shows,Trade shows Oct 24,Fictional Booth Builders,408.54,
+2024-10-11,4000,Product revenue: kettles,Product revenue: kettles Oct 24,Online store batch,,26722.30
+2024-10-12,4010,Product revenue: mugs,Product revenue: mugs Oct 24,Online store batch,,20548.42
+2024-10-12,6100-01,Marketing and advertising,Marketing and advertising Oct 24,Mock Social Platform,3082.41,
+2024-10-12,7100,Interest expense,Interest expense Oct 24,Example Savings Bank,888.20,
+2024-10-13,6300,Software and subscriptions,Software and subscriptions Oct 24,Mock Accounting Software,845.20,
+2024-10-13,6330,Travel,Travel Oct 24,Pretend Airlines,1373.38,
+2024-10-15,6200,Rent,Rent Oct 24,Example Property Holdings,7500.00,
+2024-10-15,6210,Utilities,Utilities Oct 24,Sample Water Utility,539.34,
+2024-10-16,4000,Product revenue: kettles,Product revenue: kettles Oct 24,Wholesale: Customer B204,,28219.87
+2024-10-16,6310,Professional fees,Professional fees Oct 24,Mock Legal LLP,908.61,
+2024-10-16,7000,Interest income,Interest income Oct 24,Example Savings Bank,,124.98
+2024-10-18,6100-02,Marketing and advertising,Marketing and advertising Oct 24,Pretend Print Shop,3193.38,
+2024-10-19,4000,Product revenue: kettles,Product revenue: kettles Oct 24,Wholesale: Customer A017,,27492.95
+2024-10-19,6010,Payroll taxes and benefits,Payroll taxes and benefits Oct 24,Payroll run taxes,1373.01,
+2024-10-20,5000,COGS: kettles,COGS: kettles Oct 24,Placeholder Metals Ltd,14221.45,
+2024-10-21,4010,Product revenue: mugs,Product revenue: mugs Oct 24,Wholesale: Customer C311,,19729.50
+2024-10-25,5100,Shipping and fulfillment,Shipping and fulfillment Oct 24,Placeholder Freight,6871.42,
+2024-10-25,6110,Trade shows,Trade shows Oct 24,Demo Trade Fairs,666.00,
+2024-10-26,5100,Shipping and fulfillment,Shipping and fulfillment Oct 24,Demo Parcel Service,7332.16,
+2024-11-01,5000,COGS: kettles,COGS: kettles Nov 24,Sample Kettle Works,21630.65,
+2024-11-01,6110,Trade shows,Trade shows Nov 24,Demo Trade Fairs,662.64,
+2024-11-01,6320-OFF,Office supplies,Office supplies Nov 24,Test Office Mart,360.93,
+2024-11-02,5000,COGS: kettles,COGS: kettles Nov 24,Placeholder Metals Ltd,16081.57,
+2024-11-02,6330,Travel,Travel Nov 24,Pretend Airlines,1983.96,
+2024-11-03,5100,Shipping and fulfillment,Shipping and fulfillment Nov 24,Placeholder Freight,8506.27,
+2024-11-04,4000,Product revenue: kettles,Product revenue: kettles Nov 24,Wholesale: Customer B204,,34114.34
+2024-11-04,5100,Shipping and fulfillment,Shipping and fulfillment Nov 24,Demo Parcel Service,9042.53,
+2024-11-05,6200,Rent,Rent Nov 24,Example Property Holdings,7500.00,
+2024-11-05,7100,Interest expense,Interest expense Nov 24,Example Savings Bank,829.30,
+2024-11-06,6010,Payroll taxes and benefits,Payroll taxes and benefits Nov 24,Example Benefits Plan,3010.38,
+2024-11-06,6100-01,Marketing and advertising,Marketing and advertising Nov 24,Mock Social Platform,3704.12,
+2024-11-06,6310,Professional fees,Professional fees Nov 24,Mock Legal LLP,896.30,
+2024-11-08,6310,Professional fees,Professional fees Nov 24,Sample CPA Group,1286.69,
+2024-11-09,4100,Service revenue,Service revenue Nov 24,Service plans: Customer E220,,8663.05
+2024-11-09,6100-02,Marketing and advertising,Marketing and advertising Nov 24,Pretend Print Shop,3927.61,
+2024-11-09,6110,Trade shows,Trade shows Nov 24,Fictional Booth Builders,485.26,
+2024-11-09,6300,Software and subscriptions,Software and subscriptions Nov 24,Mock Accounting Software,814.43,
+2024-11-11,4100,Service revenue,Service revenue Nov 24,Repairs counter,,4851.00
+2024-11-11,6300,Software and subscriptions,Software and subscriptions Nov 24,Example Cloud Tools,2240.59,
+2024-11-12,4000,Product revenue: kettles,Product revenue: kettles Nov 24,Online store batch,,31541.77
+2024-11-15,4100,Service revenue,Service revenue Nov 24,Service plans: Customer D101,,3695.05
+2024-11-15,5010,COGS: mugs,COGS: mugs Nov 24,Example Ceramics Co,19639.71,
+2024-11-17,4000,Product revenue: kettles,Product revenue: kettles Nov 24,Wholesale: Customer A017,,29864.85
+2024-11-19,4010,Product revenue: mugs,Product revenue: mugs Nov 24,Online store batch,,26231.70
+2024-11-19,4010,Product revenue: mugs,Product revenue: mugs Nov 24,Wholesale: Customer C311,,25213.18
+2024-11-19,6000,Salaries and wages,Salaries and wages Nov 24,Payroll run,22795.84,
+2024-11-19,6210,Utilities,Utilities Nov 24,Sample Water Utility,708.34,
+2024-11-20,7000,Interest income,Interest income Nov 24,Example Savings Bank,,119.29
+2024-11-22,6010,Payroll taxes and benefits,Payroll taxes and benefits Nov 24,Payroll run taxes,1353.98,
+2024-11-22,6210,Utilities,Utilities Nov 24,Fictional Power and Light,781.45,
+2024-11-24,6100-01,Marketing and advertising,Marketing and advertising Nov 24,Sample Ads Network,5211.55,
+2024-11-27,6330,Travel,Travel Nov 24,Placeholder Hotels,696.79,
+2024-12-01,4000,Product revenue: kettles,Product revenue: kettles Dec 24,Online store batch,,32767.84
+2024-12-03,6310,Professional fees,Professional fees Dec 24,Mock Legal LLP,950.63,
+2024-12-03,6330,Travel,Travel Dec 24,Pretend Airlines,1805.07,
+2024-12-04,5010,COGS: mugs,COGS: mugs Dec 24,Example Ceramics Co,20061.17,
+2024-12-05,4010,Product revenue: mugs,Product revenue: mugs Dec 24,Online store batch,,27066.09
+2024-12-05,5100,Shipping and fulfillment,Shipping and fulfillment Dec 24,Placeholder Freight,8522.67,
+2024-12-05,6100-01,Marketing and advertising,Marketing and advertising Dec 24,Pretend Print Shop,3544.74,
+2024-12-05,6320-OFF,Office supplies,Office supplies Dec 24,Test Office Mart,685.89,
+2024-12-06,6100-01,Marketing and advertising,Marketing and advertising Dec 24,Sample Ads Network,4714.49,
+2024-12-08,4010,Product revenue: mugs,Product revenue: mugs Dec 24,Wholesale: Customer C311,,23963.74
+2024-12-09,4100,Service revenue,Service revenue Dec 24,Service plans: Customer E220,,8976.56
+2024-12-09,6010,Payroll taxes and benefits,Payroll taxes and benefits Dec 24,Example Benefits Plan,2984.75,
+2024-12-09,6210,Utilities,Utilities Dec 24,Sample Water Utility,783.87,
+2024-12-11,4000,Product revenue: kettles,Product revenue: kettles Dec 24,Wholesale: Customer B204,,33384.69
+2024-12-11,5000,COGS: kettles,COGS: kettles Dec 24,Placeholder Metals Ltd,17960.31,
+2024-12-12,6010,Payroll taxes and benefits,Payroll taxes and benefits Dec 24,Payroll run taxes,1271.11,
+2024-12-12,7000,Interest income,Interest income Dec 24,Example Savings Bank,,139.65
+2024-12-14,4100,Service revenue,Service revenue Dec 24,Repairs counter,,5689.32
+2024-12-14,6210,Utilities,Utilities Dec 24,Fictional Power and Light,853.42,
+2024-12-15,4000,Product revenue: kettles,Product revenue: kettles Dec 24,Wholesale: Customer A017,,34177.57
+2024-12-15,4100,Service revenue,Service revenue Dec 24,Service plans: Customer D101,,3976.62
+2024-12-15,6110,Trade shows,Trade shows Dec 24,Fictional Booth Builders,482.07,
+2024-12-17,6110,Trade shows,Trade shows Dec 24,Demo Trade Fairs,706.72,
+2024-12-17,6200,Rent,Rent Dec 24,Example Property Holdings,7500.00,
+2024-12-21,5100,Shipping and fulfillment,Shipping and fulfillment Dec 24,Demo Parcel Service,9149.22,
+2024-12-21,7100,Interest expense,Interest expense Dec 24,Example Savings Bank,845.08,
+2024-12-23,6300,Software and subscriptions,Software and subscriptions Dec 24,Mock Accounting Software,869.74,
+2024-12-25,6300,Software and subscriptions,Software and subscriptions Dec 24,Example Cloud Tools,2137.60,
+2024-12-25,6310,Professional fees,Professional fees Dec 24,Sample CPA Group,1261.04,
+2024-12-27,5000,COGS: kettles,COGS: kettles Dec 24,Sample Kettle Works,21529.06,
+2024-12-27,6000,Salaries and wages,Salaries and wages Dec 24,Payroll run,22420.12,
+2024-12-27,6100-02,Marketing and advertising,Marketing and advertising Dec 24,Mock Social Platform,3165.04,
+2024-12-27,6330,Travel,Travel Dec 24,Placeholder Hotels,648.18,
+2025-01-02,7000,Interest income,Interest income Jan 25,Example Savings Bank,,112.98
+2025-01-04,6100-02,Marketing and advertising,Marketing and advertising Jan 25,Mock Social Platform,2190.27,
+2025-01-04,6110,Trade shows,Trade shows Jan 25,Demo Trade Fairs,726.60,
+2025-01-04,6200,Rent,Rent Jan 25,Example Property Holdings,7725.00,
+2025-01-05,4000,Product revenue: kettles,Product revenue: kettles Jan 25,Online store batch,,18386.26
+2025-01-05,6210,Utilities,Utilities Jan 25,Sample Water Utility,825.60,
+2025-01-06,5100,Shipping and fulfillment,Shipping and fulfillment Jan 25,Demo Parcel Service,6267.08,
+2025-01-08,4000,Product revenue: kettles,Product revenue: kettles Jan 25,Wholesale: Customer A017,,20322.34
+2025-01-08,4100,Service revenue,Service revenue Jan 25,Service plans: Customer D101,,4565.00
+2025-01-08,5100,Shipping and fulfillment,Shipping and fulfillment Jan 25,Placeholder Freight,5036.33,
+2025-01-08,6100-02,Marketing and advertising,Marketing and advertising Jan 25,Sample Ads Network,2947.78,
+2025-01-08,6210,Utilities,Utilities Jan 25,Fictional Power and Light,987.66,
+2025-01-09,6010,Payroll taxes and benefits,Payroll taxes and benefits Jan 25,Example Benefits Plan,3807.13,
+2025-01-11,6320-OFF,Office supplies,Office supplies Jan 25,Test Office Mart,803.78,
+2025-01-12,4010,Product revenue: mugs,Product revenue: mugs Jan 25,Wholesale: Customer C311,,15241.69
+2025-01-13,6310,Professional fees,Professional fees Jan 25,Sample CPA Group,1089.18,
+2025-01-14,6330,Travel,Travel Jan 25,Pretend Airlines,1732.58,
+2025-01-15,5000,COGS: kettles,COGS: kettles Jan 25,Placeholder Metals Ltd,10771.36,
+2025-01-16,6110,Trade shows,Trade shows Jan 25,Fictional Booth Builders,439.47,
+2025-01-18,5010,COGS: mugs,COGS: mugs Jan 25,Example Ceramics Co,12176.71,
+2025-01-18,6000,Salaries and wages,Salaries and wages Jan 25,Payroll run,28220.85,
+2025-01-19,4000,Product revenue: kettles,Product revenue: kettles Jan 25,Wholesale: Customer B204,,22840.49
+2025-01-19,4010,Product revenue: mugs,Product revenue: mugs Jan 25,Online store batch,,15812.55
+2025-01-19,4100,Service revenue,Service revenue Jan 25,Repairs counter,,5302.22
+2025-01-20,6310,Professional fees,Professional fees Jan 25,Mock Legal LLP,817.13,
+2025-01-21,6300,Software and subscriptions,Software and subscriptions Jan 25,Mock Accounting Software,836.61,
+2025-01-22,7100,Interest expense,Interest expense Jan 25,Example Savings Bank,846.38,
+2025-01-24,5000,COGS: kettles,COGS: kettles Jan 25,Sample Kettle Works,13577.17,
+2025-01-24,6010,Payroll taxes and benefits,Payroll taxes and benefits Jan 25,Payroll run taxes,1552.86,
+2025-01-25,4100,Service revenue,Service revenue Jan 25,Service plans: Customer E220,,8538.02
+2025-01-27,6300,Software and subscriptions,Software and subscriptions Jan 25,Example Cloud Tools,2274.73,
+2025-01-27,6330,Travel,Travel Jan 25,Placeholder Hotels,672.40,
+2025-01-28,6100-01,Marketing and advertising,Marketing and advertising Jan 25,Pretend Print Shop,2310.82,
+2025-02-01,4010,Product revenue: mugs,Product revenue: mugs Feb 25,Online store batch,,15084.32
+2025-02-01,6310,Professional fees,Professional fees Feb 25,Sample CPA Group,4908.42,
+2025-02-02,4100,Service revenue,Service revenue Feb 25,Repairs counter,,5291.02
+2025-02-03,4000,Product revenue: kettles,Product revenue: kettles Feb 25,Wholesale: Customer B204,,20697.80
+2025-02-03,6010,Payroll taxes and benefits,Payroll taxes and benefits Feb 25,Example Benefits Plan,3658.05,
+2025-02-04,6000,Salaries and wages,Salaries and wages Feb 25,Payroll run,27932.85,
+2025-02-05,4010,Product revenue: mugs,Product revenue: mugs Feb 25,Wholesale: Customer C311,,13191.18
+2025-02-06,7000,Interest income,Interest income Feb 25,Example Savings Bank,,109.96
+2025-02-08,6300,Software and subscriptions,Software and subscriptions Feb 25,Mock Accounting Software,873.80,
+2025-02-08,6320-OFF,Office supplies,Office supplies Feb 25,Test Office Mart,696.06,
+2025-02-10,5100,Shipping and fulfillment,Shipping and fulfillment Feb 25,Placeholder Freight,4769.07,
+2025-02-10,5100,Shipping and fulfillment,Shipping and fulfillment Feb 25,Demo Parcel Service,5524.49,
+2025-02-10,6100-02,Marketing and advertising,Marketing and advertising Feb 25,Mock Social Platform,2362.11,
+2025-02-10,6300,Software and subscriptions,Software and subscriptions Feb 25,Example Cloud Tools,2212.93,
+2025-02-10,6330,Travel,Travel Feb 25,Pretend Airlines,1563.30,
+2025-02-10,6330,Travel,Travel Feb 25,Placeholder Hotels,591.08,
+2025-02-12,4000,Product revenue: kettles,Product revenue: kettles Feb 25,Online store batch,,17464.26
+2025-02-12,7100,Interest expense,Interest expense Feb 25,Example Savings Bank,827.66,
+2025-02-13,6310,Professional fees,Professional fees Feb 25,Mock Legal LLP,3458.64,
+2025-02-15,6210,Utilities,Utilities Feb 25,Sample Water Utility,837.00,
+2025-02-17,4000,Product revenue: kettles,Product revenue: kettles Feb 25,Wholesale: Customer A017,,18830.30
+2025-02-17,5010,COGS: mugs,COGS: mugs Feb 25,Example Ceramics Co,11111.11,
+2025-02-17,6010,Payroll taxes and benefits,Payroll taxes and benefits Feb 25,Payroll run taxes,1633.43,
+2025-02-17,6100-01,Marketing and advertising,Marketing and advertising Feb 25,Sample Ads Network,2924.69,
+2025-02-19,6100-02,Marketing and advertising,Marketing and advertising Feb 25,Pretend Print Shop,2372.88,
+2025-02-19,6200,Rent,Rent Feb 25,Example Property Holdings,7725.00,
+2025-02-20,5000,COGS: kettles,COGS: kettles Feb 25,Placeholder Metals Ltd,9880.58,
+2025-02-21,4100,Service revenue,Service revenue Feb 25,Service plans: Customer D101,,4160.69
+2025-02-21,5000,COGS: kettles,COGS: kettles Feb 25,Sample Kettle Works,12633.24,
+2025-02-23,6210,Utilities,Utilities Feb 25,Fictional Power and Light,1021.22,
+2025-02-24,6110,Trade shows,Trade shows Feb 25,Demo Trade Fairs,772.29,
+2025-02-26,4100,Service revenue,Service revenue Feb 25,Service plans: Customer E220,,8723.33
+2025-02-27,6110,Trade shows,Trade shows Feb 25,Fictional Booth Builders,561.22,
+2025-03-01,6210,Utilities,Utilities Mar 25,Sample Water Utility,680.16,
+2025-03-03,6110,Trade shows,Trade shows Mar 25,Fictional Booth Builders,4617.32,
+2025-03-03,6330,Travel,Travel Mar 25,Pretend Airlines,2200.70,
+2025-03-04,6330,Travel,Travel Mar 25,Placeholder Hotels,780.78,
+2025-03-05,4010,Product revenue: mugs,Product revenue: mugs Mar 25,Online store batch,,17946.48
+2025-03-09,4100,Service revenue,Service revenue Mar 25,Service plans: Customer E220,,9440.79
+2025-03-10,6000,Salaries and wages,Salaries and wages Mar 25,Payroll run,28854.08,
+2025-03-10,6100-01,Marketing and advertising,Marketing and advertising Mar 25,Mock Social Platform,2731.22,
+2025-03-10,6300,Software and subscriptions,Software and subscriptions Mar 25,Example Cloud Tools,2169.88,
+2025-03-12,4000,Product revenue: kettles,Product revenue: kettles Mar 25,Online store batch,,23000.84
+2025-03-13,5100,Shipping and fulfillment,Shipping and fulfillment Mar 25,Demo Parcel Service,6748.30,
+2025-03-13,6100-02,Marketing and advertising,Marketing and advertising Mar 25,Sample Ads Network,3158.48,
+2025-03-13,6110,Trade shows,Trade shows Mar 25,Demo Trade Fairs,7247.22,
+2025-03-13,6310,Professional fees,Professional fees Mar 25,Sample CPA Group,3944.19,
+2025-03-13,7000,Interest income,Interest income Mar 25,Example Savings Bank,,120.98
+2025-03-14,4100,Service revenue,Service revenue Mar 25,Repairs counter,,5785.92
+2025-03-14,6210,Utilities,Utilities Mar 25,Fictional Power and Light,869.39,
+2025-03-14,7100,Interest expense,Interest expense Mar 25,Example Savings Bank,838.27,
+2025-03-16,5000,COGS: kettles,COGS: kettles Mar 25,Placeholder Metals Ltd,13910.29,
+2025-03-17,4000,Product revenue: kettles,Product revenue: kettles Mar 25,Wholesale: Customer A017,,23576.03
+2025-03-18,6010,Payroll taxes and benefits,Payroll taxes and benefits Mar 25,Payroll run taxes,1721.54,
+2025-03-18,6100-02,Marketing and advertising,Marketing and advertising Mar 25,Pretend Print Shop,3072.93,
+2025-03-18,6300,Software and subscriptions,Software and subscriptions Mar 25,Mock Accounting Software,969.92,
+2025-03-19,5000,COGS: kettles,COGS: kettles Mar 25,Sample Kettle Works,15013.71,
+2025-03-19,5010,COGS: mugs,COGS: mugs Mar 25,Example Ceramics Co,13534.80,
+2025-03-20,4010,Product revenue: mugs,Product revenue: mugs Mar 25,Wholesale: Customer C311,,16146.83
+2025-03-20,6320-OFF,Office supplies,Office supplies Mar 25,Test Office Mart,909.93,
+2025-03-21,6010,Payroll taxes and benefits,Payroll taxes and benefits Mar 25,Example Benefits Plan,3706.37,
+2025-03-22,4000,Product revenue: kettles,Product revenue: kettles Mar 25,Wholesale: Customer B204,,26328.21
+2025-03-22,6310,Professional fees,Professional fees Mar 25,Mock Legal LLP,2914.67,
+2025-03-24,4100,Service revenue,Service revenue Mar 25,Service plans: Customer D101,,4585.21
+2025-03-27,6200,Rent,Rent Mar 25,Example Property Holdings,7725.00,
+2025-03-28,5100,Shipping and fulfillment,Shipping and fulfillment Mar 25,Placeholder Freight,5959.34,
+2025-04-01,6000,Salaries and wages,Salaries and wages Apr 25,Payroll run,28511.43,
+2025-04-01,6110,Trade shows,Trade shows Apr 25,Fictional Booth Builders,472.44,
+2025-04-04,6310,Professional fees,Professional fees Apr 25,Mock Legal LLP,773.39,
+2025-04-05,6300,Software and subscriptions,Software and subscriptions Apr 25,Example Cloud Tools,2263.56,
+2025-04-06,4000,Product revenue: kettles,Product revenue: kettles Apr 25,Wholesale: Customer B204,,26032.60
+2025-04-06,5000,COGS: kettles,COGS: kettles Apr 25,Placeholder Metals Ltd,11998.33,
+2025-04-06,6110,Trade shows,Trade shows Apr 25,Demo Trade Fairs,734.47,
+2025-04-07,5000,COGS: kettles,COGS: kettles Apr 25,Sample Kettle Works,16160.84,
+2025-04-08,7000,Interest income,Interest income Apr 25,Example Savings Bank,,133.75
+2025-04-10,6010,Payroll taxes and benefits,Payroll taxes and benefits Apr 25,Payroll run taxes,1758.89,
+2025-04-12,6300,Software and subscriptions,Software and subscriptions Apr 25,Mock Accounting Software,899.44,
+2025-04-12,6310,Professional fees,Professional fees Apr 25,Sample CPA Group,1063.80,
+2025-04-13,6320-OFF,Office supplies,Office supplies Apr 25,Test Office Mart,578.60,
+2025-04-15,6330,Travel,Travel Apr 25,Placeholder Hotels,593.72,
+2025-04-16,6100-02,Marketing and advertising,Marketing and advertising Apr 25,Sample Ads Network,3786.75,
+2025-04-17,4010,Product revenue: mugs,Product revenue: mugs Apr 25,Wholesale: Customer C311,,17582.02
+2025-04-17,4100,Service revenue,Service revenue Apr 25,Repairs counter,,5600.33
+2025-04-17,6200,Rent,Rent Apr 25,Example Property Holdings,7725.00,
+2025-04-19,4000,Product revenue: kettles,Product revenue: kettles Apr 25,Online store batch,,21620.85
+2025-04-19,6100-01,Marketing and advertising,Marketing and advertising Apr 25,Pretend Print Shop,2953.40,
+2025-04-19,6330,Travel,Travel Apr 25,Pretend Airlines,1358.42,
+2025-04-19,7100,Interest expense,Interest expense Apr 25,Example Savings Bank,807.33,
+2025-04-20,5010,COGS: mugs,COGS: mugs Apr 25,Example Ceramics Co,14004.70,
+2025-04-21,4100,Service revenue,Service revenue Apr 25,Service plans: Customer E220,,9760.74
+2025-04-21,5100,Shipping and fulfillment,Shipping and fulfillment Apr 25,Placeholder Freight,5956.19,
+2025-04-21,6210,Utilities,Utilities Apr 25,Sample Water Utility,557.21,
+2025-04-23,4000,Product revenue: kettles,Product revenue: kettles Apr 25,Wholesale: Customer A017,,24006.14
+2025-04-23,5100,Shipping and fulfillment,Shipping and fulfillment Apr 25,Demo Parcel Service,7035.41,
+2025-04-26,6210,Utilities,Utilities Apr 25,Fictional Power and Light,653.01,
+2025-04-27,4010,Product revenue: mugs,Product revenue: mugs Apr 25,Online store batch,,18342.48
+2025-04-27,4100,Service revenue,Service revenue Apr 25,Service plans: Customer D101,,3988.18
+2025-04-27,6010,Payroll taxes and benefits,Payroll taxes and benefits Apr 25,Example Benefits Plan,3635.54,
+2025-04-28,6100-01,Marketing and advertising,Marketing and advertising Apr 25,Mock Social Platform,2939.48,
+2025-05-03,4100,Service revenue,Service revenue May 25,Service plans: Customer E220,,8712.39
+2025-05-03,6100-01,Marketing and advertising,Marketing and advertising May 25,Sample Ads Network,3382.73,
+2025-05-04,5100,Shipping and fulfillment,Shipping and fulfillment May 25,Placeholder Freight,6369.73,
+2025-05-05,6300,Software and subscriptions,Software and subscriptions May 25,Example Cloud Tools,2340.50,
+2025-05-06,4100,Service revenue,Service revenue May 25,Repairs counter,,4607.43
+2025-05-08,6110,Trade shows,Trade shows May 25,Demo Trade Fairs,786.51,
+2025-05-08,6310,Professional fees,Professional fees May 25,Mock Legal LLP,934.81,
+2025-05-09,6010,Payroll taxes and benefits,Payroll taxes and benefits May 25,Example Benefits Plan,3624.80,
+2025-05-09,6100-01,Marketing and advertising,Marketing and advertising May 25,Mock Social Platform,2513.39,
+2025-05-10,4000,Product revenue: kettles,Product revenue: kettles May 25,Online store batch,,22880.38
+2025-05-10,5000,COGS: kettles,COGS: kettles May 25,Sample Kettle Works,17312.41,
+2025-05-10,6210,Utilities,Utilities May 25,Fictional Power and Light,669.04,
+2025-05-12,6110,Trade shows,Trade shows May 25,Fictional Booth Builders,558.86,
+2025-05-13,6000,Salaries and wages,Salaries and wages May 25,Payroll run,28168.88,
+2025-05-13,6200,Rent,Rent May 25,Example Property Holdings,7725.00,
+2025-05-13,7100,Interest expense,Interest expense May 25,Example Savings Bank,798.41,
+2025-05-14,4010,Product revenue: mugs,Product revenue: mugs May 25,Wholesale: Customer C311,,17117.01
+2025-05-14,6010,Payroll taxes and benefits,Payroll taxes and benefits May 25,Payroll run taxes,1745.28,
+2025-05-16,4000,Product revenue: kettles,Product revenue: kettles May 25,Wholesale: Customer B204,,27593.76
+2025-05-17,6210,Utilities,Utilities May 25,Sample Water Utility,585.25,
+2025-05-18,5000,COGS: kettles,COGS: kettles May 25,Placeholder Metals Ltd,13307.42,
+2025-05-18,5010,COGS: mugs,COGS: mugs May 25,Example Ceramics Co,14169.26,
+2025-05-18,6100-02,Marketing and advertising,Marketing and advertising May 25,Pretend Print Shop,2979.32,
+2025-05-20,4000,Product revenue: kettles,Product revenue: kettles May 25,Wholesale: Customer A017,,26288.51
+2025-05-20,6300,Software and subscriptions,Software and subscriptions May 25,Mock Accounting Software,981.20,
+2025-05-20,6310,Professional fees,Professional fees May 25,Sample CPA Group,1221.22,
+2025-05-23,4010,Product revenue: mugs,Product revenue: mugs May 25,Online store batch,,19327.00
+2025-05-23,7000,Interest income,Interest income May 25,Example Savings Bank,,117.04
+2025-05-24,6330,Travel,Travel May 25,Placeholder Hotels,653.64,
+2025-05-25,6320-OFF,Office supplies,Office supplies May 25,Test Office Mart,740.75,
+2025-05-27,5100,Shipping and fulfillment,Shipping and fulfillment May 25,Demo Parcel Service,7162.10,
+2025-05-28,4100,Service revenue,Service revenue May 25,Service plans: Customer D101,,3840.44
+2025-05-28,6330,Travel,Travel May 25,Pretend Airlines,1882.61,
+2025-06-02,6010,Payroll taxes and benefits,Payroll taxes and benefits Jun 25,Payroll run taxes,1861.22,
+2025-06-03,4000,Product revenue: kettles,Product revenue: kettles Jun 25,Wholesale: Customer A017,,27382.64
+2025-06-03,4010,Product revenue: mugs,Product revenue: mugs Jun 25,Online store batch,,19390.52
+2025-06-04,6200,Rent,Rent Jun 25,Example Property Holdings,7725.00,
+2025-06-06,5100,Shipping and fulfillment,Shipping and fulfillment Jun 25,Demo Parcel Service,7637.09,
+2025-06-07,4000,Product revenue: kettles,Product revenue: kettles Jun 25,Online store batch,,25801.70
+2025-06-07,7000,Interest income,Interest income Jun 25,Example Savings Bank,,114.71
+2025-06-08,6210,Utilities,Utilities Jun 25,Sample Water Utility,608.67,
+2025-06-09,4100,Service revenue,Service revenue Jun 25,Repairs counter,,4497.21
+2025-06-09,6110,Trade shows,Trade shows Jun 25,Demo Trade Fairs,705.60,
+2025-06-09,6310,Professional fees,Professional fees Jun 25,Sample CPA Group,1253.54,
+2025-06-10,4010,Product revenue: mugs,Product revenue: mugs Jun 25,Wholesale: Customer C311,,18245.81
+2025-06-12,5100,Shipping and fulfillment,Shipping and fulfillment Jun 25,Placeholder Freight,6496.24,
+2025-06-14,5000,COGS: kettles,COGS: kettles Jun 25,Placeholder Metals Ltd,15069.58,
+2025-06-14,6010,Payroll taxes and benefits,Payroll taxes and benefits Jun 25,Example Benefits Plan,3533.19,
+2025-06-14,6320-OFF,Office supplies,Office supplies Jun 25,Test Office Mart,720.64,
+2025-06-17,6330,Travel,Travel Jun 25,Placeholder Hotels,543.01,
+2025-06-18,6100-02,Marketing and advertising,Marketing and advertising Jun 25,Sample Ads Network,3542.99,
+2025-06-19,6100-01,Marketing and advertising,Marketing and advertising Jun 25,Pretend Print Shop,2935.86,
+2025-06-19,6210,Utilities,Utilities Jun 25,Fictional Power and Light,693.23,
+2025-06-20,6000,Salaries and wages,Salaries and wages Jun 25,Payroll run,28237.62,
+2025-06-21,6100-01,Marketing and advertising,Marketing and advertising Jun 25,Mock Social Platform,2464.48,
+2025-06-22,5000,COGS: kettles,COGS: kettles Jun 25,Sample Kettle Works,16554.97,
+2025-06-22,6110,Trade shows,Trade shows Jun 25,Fictional Booth Builders,487.29,
+2025-06-23,5010,COGS: mugs,COGS: mugs Jun 25,Example Ceramics Co,14531.90,
+2025-06-24,6300,Software and subscriptions,Software and subscriptions Jun 25,Mock Accounting Software,986.68,
+2025-06-24,6310,Professional fees,Professional fees Jun 25,Mock Legal LLP,879.70,
+2025-06-24,6330,Travel,Travel Jun 25,Pretend Airlines,1473.92,
+2025-06-25,4100,Service revenue,Service revenue Jun 25,Service plans: Customer E220,,7650.33
+2025-06-25,6300,Software and subscriptions,Software and subscriptions Jun 25,Example Cloud Tools,2329.04,
+2025-06-26,4000,Product revenue: kettles,Product revenue: kettles Jun 25,Wholesale: Customer B204,,26676.73
+2025-06-28,4100,Service revenue,Service revenue Jun 25,Service plans: Customer D101,,3784.89
+2025-06-28,7100,Interest expense,Interest expense Jun 25,Example Savings Bank,787.29,
+2025-07-01,6210,Utilities,Utilities Jul 25,Fictional Power and Light,769.63,
+2025-07-01,6310,Professional fees,Professional fees Jul 25,Sample CPA Group,1025.34,
+2025-07-02,4010,Product revenue: mugs,Product revenue: mugs Jul 25,Online store batch,,20891.62
+2025-07-02,6100-02,Marketing and advertising,Marketing and advertising Jul 25,Mock Social Platform,2423.41,
+2025-07-04,6110,Trade shows,Trade shows Jul 25,Demo Trade Fairs,622.09,
+2025-07-04,6300,Software and subscriptions,Software and subscriptions Jul 25,Mock Accounting Software,1073.35,
+2025-07-05,4100,Service revenue,Service revenue Jul 25,Service plans: Customer D101,,3281.00
+2025-07-05,5000,COGS: kettles,COGS: kettles Jul 25,Sample Kettle Works,16618.09,
+2025-07-06,4000,Product revenue: kettles,Product revenue: kettles Jul 25,Wholesale: Customer A017,,25010.40
+2025-07-06,6000,Salaries and wages,Salaries and wages Jul 25,Payroll run,28277.81,
+2025-07-07,6100-01,Marketing and advertising,Marketing and advertising Jul 25,Sample Ads Network,3070.73,
+2025-07-08,4100,Service revenue,Service revenue Jul 25,Repairs counter,,4124.00
+2025-07-10,6100-01,Marketing and advertising,Marketing and advertising Jul 25,Pretend Print Shop,2658.88,
+2025-07-11,6110,Trade shows,Trade shows Jul 25,Fictional Booth Builders,434.09,
+2025-07-12,4010,Product revenue: mugs,Product revenue: mugs Jul 25,Wholesale: Customer C311,,17215.81
+2025-07-12,6200,Rent,Rent Jul 25,Example Property Holdings,7725.00,
+2025-07-13,7100,Interest expense,Interest expense Jul 25,Example Savings Bank,781.73,
+2025-07-18,5100,Shipping and fulfillment,Shipping and fulfillment Jul 25,Demo Parcel Service,7133.25,
+2025-07-21,5100,Shipping and fulfillment,Shipping and fulfillment Jul 25,Placeholder Freight,7059.13,
+2025-07-21,6320-OFF,Office supplies,Office supplies Jul 25,Test Office Mart,698.71,
+2025-07-21,6330,Travel,Travel Jul 25,Pretend Airlines,2120.84,
+2025-07-21,6330,Travel,Travel Jul 25,Placeholder Hotels,849.34,
+2025-07-22,4100,Service revenue,Service revenue Jul 25,Service plans: Customer E220,,6840.86
+2025-07-23,5000,COGS: kettles,COGS: kettles Jul 25,Placeholder Metals Ltd,15217.41,
+2025-07-23,5010,COGS: mugs,COGS: mugs Jul 25,Example Ceramics Co,15223.34,
+2025-07-24,6300,Software and subscriptions,Software and subscriptions Jul 25,Example Cloud Tools,2396.73,
+2025-07-24,7000,Interest income,Interest income Jul 25,Example Savings Bank,,117.05
+2025-07-25,4000,Product revenue: kettles,Product revenue: kettles Jul 25,Wholesale: Customer B204,,29999.08
+2025-07-25,6010,Payroll taxes and benefits,Payroll taxes and benefits Jul 25,Payroll run taxes,1732.24,
+2025-07-25,6210,Utilities,Utilities Jul 25,Sample Water Utility,667.37,
+2025-07-26,6310,Professional fees,Professional fees Jul 25,Mock Legal LLP,814.57,
+2025-07-27,4000,Product revenue: kettles,Product revenue: kettles Jul 25,Online store batch,,25070.62
+2025-07-27,6010,Payroll taxes and benefits,Payroll taxes and benefits Jul 25,Example Benefits Plan,3590.55,
+2025-08-02,4100,Service revenue,Service revenue Aug 25,Service plans: Customer E220,,7685.05
+2025-08-02,6000,Salaries and wages,Salaries and wages Aug 25,Payroll run,28436.81,
+2025-08-02,6010,Payroll taxes and benefits,Payroll taxes and benefits Aug 25,Example Benefits Plan,3649.65,
+2025-08-04,4000,Product revenue: kettles,Product revenue: kettles Aug 25,Wholesale: Customer A017,,26054.56
+2025-08-04,4100,Service revenue,Service revenue Aug 25,Repairs counter,,4493.63
+2025-08-05,5100,Shipping and fulfillment,Shipping and fulfillment Aug 25,Placeholder Freight,6566.08,
+2025-08-05,7100,Interest expense,Interest expense Aug 25,Example Savings Bank,811.51,
+2025-08-08,4010,Product revenue: mugs,Product revenue: mugs Aug 25,Wholesale: Customer C311,,17266.39
+2025-08-08,7000,Interest income,Interest income Aug 25,Example Savings Bank,,116.28
+2025-08-09,4100,Service revenue,Service revenue Aug 25,Service plans: Customer D101,,3141.99
+2025-08-10,6330,Travel,Travel Aug 25,Pretend Airlines,1829.71,
+2025-08-11,6100-01,Marketing and advertising,Marketing and advertising Aug 25,Mock Social Platform,2524.60,
+2025-08-12,4010,Product revenue: mugs,Product revenue: mugs Aug 25,Online store batch,,19136.94
+2025-08-12,6010,Payroll taxes and benefits,Payroll taxes and benefits Aug 25,Payroll run taxes,1797.98,
+2025-08-13,6110,Trade shows,Trade shows Aug 25,Fictional Booth Builders,464.16,
+2025-08-13,6300,Software and subscriptions,Software and subscriptions Aug 25,Mock Accounting Software,991.62,
+2025-08-14,6320-OFF,Office supplies,Office supplies Aug 25,Test Office Mart,618.20,
+2025-08-15,6100-01,Marketing and advertising,Marketing and advertising Aug 25,Pretend Print Shop,2729.81,
+2025-08-16,5000,COGS: kettles,COGS: kettles Aug 25,Sample Kettle Works,17787.14,
+2025-08-16,5000,COGS: kettles,COGS: kettles Aug 25,Placeholder Metals Ltd,14641.12,
+2025-08-17,6210,Utilities,Utilities Aug 25,Sample Water Utility,709.08,
+2025-08-17,6330,Travel,Travel Aug 25,Placeholder Hotels,717.74,
+2025-08-18,6210,Utilities,Utilities Aug 25,Fictional Power and Light,817.21,
+2025-08-20,5010,COGS: mugs,COGS: mugs Aug 25,Example Ceramics Co,14496.70,
+2025-08-20,6310,Professional fees,Professional fees Aug 25,Sample CPA Group,1147.49,
+2025-08-21,5100,Shipping and fulfillment,Shipping and fulfillment Aug 25,Demo Parcel Service,7121.09,
+2025-08-21,6300,Software and subscriptions,Software and subscriptions Aug 25,Example Cloud Tools,2413.02,
+2025-08-22,6310,Professional fees,Professional fees Aug 25,Mock Legal LLP,957.57,
+2025-08-23,6100-02,Marketing and advertising,Marketing and advertising Aug 25,Sample Ads Network,3334.60,
+2025-08-24,4000,Product revenue: kettles,Product revenue: kettles Aug 25,Wholesale: Customer B204,,29804.35
+2025-08-24,6110,Trade shows,Trade shows Aug 25,Demo Trade Fairs,670.96,
+2025-08-26,6200,Rent,Rent Aug 25,Example Property Holdings,7725.00,
+2025-08-28,4000,Product revenue: kettles,Product revenue: kettles Aug 25,Online store batch,,25323.82
+2025-09-01,6100-01,Marketing and advertising,Marketing and advertising Sep 25,Pretend Print Shop,3013.46,
+2025-09-01,7100,Interest expense,Interest expense Sep 25,Example Savings Bank,784.96,
+2025-09-03,6110,Trade shows,Trade shows Sep 25,Fictional Booth Builders,5339.58,
+2025-09-04,4000,Product revenue: kettles,Product revenue: kettles Sep 25,Wholesale: Customer B204,,29435.51
+2025-09-04,6310,Professional fees,Professional fees Sep 25,Mock Legal LLP,869.10,
+2025-09-04,6320-OFF,Office supplies,Office supplies Sep 25,Test Office Mart,609.29,
+2025-09-05,6110,Trade shows,Trade shows Sep 25,Demo Trade Fairs,8368.14,
+2025-09-07,6010,Payroll taxes and benefits,Payroll taxes and benefits Sep 25,Payroll run taxes,1690.70,
+2025-09-07,6330,Travel,Travel Sep 25,Placeholder Hotels,580.84,
+2025-09-08,4000,Product revenue: kettles,Product revenue: kettles Sep 25,Online store batch,,27267.01
+2025-09-08,4010,Product revenue: mugs,Product revenue: mugs Sep 25,Wholesale: Customer C311,,18669.81
+2025-09-08,4100,Service revenue,Service revenue Sep 25,Service plans: Customer E220,,8595.95
+2025-09-08,4100,Service revenue,Service revenue Sep 25,Repairs counter,,5502.41
+2025-09-08,6100-01,Marketing and advertising,Marketing and advertising Sep 25,Sample Ads Network,3675.70,
+2025-09-09,6330,Travel,Travel Sep 25,Pretend Airlines,1579.50,
+2025-09-11,6210,Utilities,Utilities Sep 25,Fictional Power and Light,727.13,
+2025-09-12,6100-01,Marketing and advertising,Marketing and advertising Sep 25,Mock Social Platform,3122.80,
+2025-09-13,4000,Product revenue: kettles,Product revenue: kettles Sep 25,Wholesale: Customer A017,,30336.41
+2025-09-17,5100,Shipping and fulfillment,Shipping and fulfillment Sep 25,Placeholder Freight,6667.25,
+2025-09-18,4010,Product revenue: mugs,Product revenue: mugs Sep 25,Online store batch,,19289.25
+2025-09-18,6310,Professional fees,Professional fees Sep 25,Sample CPA Group,1289.86,
+2025-09-19,5000,COGS: kettles,COGS: kettles Sep 25,Sample Kettle Works,18494.08,
+2025-09-19,7000,Interest income,Interest income Sep 25,Example Savings Bank,,98.07
+2025-09-21,5100,Shipping and fulfillment,Shipping and fulfillment Sep 25,Demo Parcel Service,7574.00,
+2025-09-22,6000,Salaries and wages,Salaries and wages Sep 25,Payroll run,28674.80,
+2025-09-23,4100,Service revenue,Service revenue Sep 25,Service plans: Customer D101,,4292.05
+2025-09-24,6200,Rent,Rent Sep 25,Example Property Holdings,7725.00,
+2025-09-24,6300,Software and subscriptions,Software and subscriptions Sep 25,Example Cloud Tools,2564.12,
+2025-09-24,6300,Software and subscriptions,Software and subscriptions Sep 25,Mock Accounting Software,1080.04,
+2025-09-25,6010,Payroll taxes and benefits,Payroll taxes and benefits Sep 25,Example Benefits Plan,3823.13,
+2025-09-26,5010,COGS: mugs,COGS: mugs Sep 25,Example Ceramics Co,14848.24,
+2025-09-27,6210,Utilities,Utilities Sep 25,Sample Water Utility,703.47,
+2025-09-28,5000,COGS: kettles,COGS: kettles Sep 25,Placeholder Metals Ltd,15537.89,
+2025-10-03,4100,Service revenue,Service revenue Oct 25,Repairs counter,,5430.19
+2025-10-05,6200,Rent,Rent Oct 25,Example Property Holdings,7725.00,
+2025-10-06,6010,Payroll taxes and benefits,Payroll taxes and benefits Oct 25,Payroll run taxes,1846.86,
+2025-10-08,6320-OFF,Office supplies,Office supplies Oct 25,Test Office Mart,810.28,
+2025-10-09,6210,Utilities,Utilities Oct 25,Fictional Power and Light,682.39,
+2025-10-10,6000,Salaries and wages,Salaries and wages Oct 25,Payroll run,28694.93,
+2025-10-11,6100-01,Marketing and advertising,Marketing and advertising Oct 25,Sample Ads Network,4366.37,
+2025-10-11,6100-01,Marketing and advertising,Marketing and advertising Oct 25,Pretend Print Shop,3990.14,
+2025-10-11,6100-02,Marketing and advertising,Marketing and advertising Oct 25,Mock Social Platform,3421.56,
+2025-10-12,5100,Shipping and fulfillment,Shipping and fulfillment Oct 25,Demo Parcel Service,9050.40,
+2025-10-12,6310,Professional fees,Professional fees Oct 25,Sample CPA Group,1261.05,
+2025-10-15,4010,Product revenue: mugs,Product revenue: mugs Oct 25,Wholesale: Customer C311,,20770.88
+2025-10-16,4100,Service revenue,Service revenue Oct 25,Service plans: Customer D101,,3934.28
+2025-10-18,4000,Product revenue: kettles,Product revenue: kettles Oct 25,Online store batch,,29138.61
+2025-10-18,6300,Software and subscriptions,Software and subscriptions Oct 25,Example Cloud Tools,2671.98,
+2025-10-18,7100,Interest expense,Interest expense Oct 25,Example Savings Bank,767.64,
+2025-10-19,6210,Utilities,Utilities Oct 25,Sample Water Utility,570.04,
+2025-10-20,5000,COGS: kettles,COGS: kettles Oct 25,Sample Kettle Works,20775.06,
+2025-10-20,5100,Shipping and fulfillment,Shipping and fulfillment Oct 25,Placeholder Freight,7853.20,
+2025-10-20,6110,Trade shows,Trade shows Oct 25,Demo Trade Fairs,697.26,
+2025-10-21,6110,Trade shows,Trade shows Oct 25,Fictional Booth Builders,506.42,
+2025-10-21,6310,Professional fees,Professional fees Oct 25,Mock Legal LLP,952.46,
+2025-10-21,7000,Interest income,Interest income Oct 25,Example Savings Bank,,119.92
+2025-10-23,4010,Product revenue: mugs,Product revenue: mugs Oct 25,Online store batch,,25381.09
+2025-10-23,5010,COGS: mugs,COGS: mugs Oct 25,Example Ceramics Co,18054.36,
+2025-10-24,6010,Payroll taxes and benefits,Payroll taxes and benefits Oct 25,Example Benefits Plan,3576.12,
+2025-10-24,6330,Travel,Travel Oct 25,Placeholder Hotels,566.92,
+2025-10-25,6330,Travel,Travel Oct 25,Pretend Airlines,1576.36,
+2025-10-26,4100,Service revenue,Service revenue Oct 25,Service plans: Customer E220,,9918.83
+2025-10-27,4000,Product revenue: kettles,Product revenue: kettles Oct 25,Wholesale: Customer B204,,32873.81
+2025-10-27,5000,COGS: kettles,COGS: kettles Oct 25,Placeholder Metals Ltd,17063.82,
+2025-10-28,4000,Product revenue: kettles,Product revenue: kettles Oct 25,Wholesale: Customer A017,,34134.89
+2025-10-28,6300,Software and subscriptions,Software and subscriptions Oct 25,Mock Accounting Software,926.07,
+2025-11-02,6100-02,Marketing and advertising,Marketing and advertising Nov 25,Sample Ads Network,5624.84,
+2025-11-03,5000,COGS: kettles,COGS: kettles Nov 25,Placeholder Metals Ltd,20158.13,
+2025-11-03,5010,COGS: mugs,COGS: mugs Nov 25,Example Ceramics Co,19884.28,
+2025-11-03,6000,Salaries and wages,Salaries and wages Nov 25,Payroll run,28276.28,
+2025-11-03,6330,Travel,Travel Nov 25,Placeholder Hotels,850.49,
+2025-11-05,4100,Service revenue,Service revenue Nov 25,Service plans: Customer E220,,9007.87
+2025-11-06,4100,Service revenue,Service revenue Nov 25,Service plans: Customer D101,,4178.98
+2025-11-07,4010,Product revenue: mugs,Product revenue: mugs Nov 25,Online store batch,,28536.12
+2025-11-07,6110,Trade shows,Trade shows Nov 25,Demo Trade Fairs,694.11,
+2025-11-08,4000,Product revenue: kettles,Product revenue: kettles Nov 25,Wholesale: Customer B204,,40059.42
+2025-11-09,6010,Payroll taxes and benefits,Payroll taxes and benefits Nov 25,Payroll run taxes,1760.88,
+2025-11-11,6310,Professional fees,Professional fees Nov 25,Mock Legal LLP,947.82,
+2025-11-15,5100,Shipping and fulfillment,Shipping and fulfillment Nov 25,Placeholder Freight,9263.98,
+2025-11-15,6100-01,Marketing and advertising,Marketing and advertising Nov 25,Mock Social Platform,4047.24,
+2025-11-15,7100,Interest expense,Interest expense Nov 25,Example Savings Bank,738.48,
+2025-11-17,4000,Product revenue: kettles,Product revenue: kettles Nov 25,Wholesale: Customer A017,,37878.85
+2025-11-19,6210,Utilities,Utilities Nov 25,Fictional Power and Light,755.06,
+2025-11-20,6100-02,Marketing and advertising,Marketing and advertising Nov 25,Pretend Print Shop,4229.83,
+2025-11-20,6200,Rent,Rent Nov 25,Example Property Holdings,7725.00,
+2025-11-20,7000,Interest income,Interest income Nov 25,Example Savings Bank,,107.47
+2025-11-21,6300,Software and subscriptions,Software and subscriptions Nov 25,Example Cloud Tools,2568.77,
+2025-11-21,6300,Software and subscriptions,Software and subscriptions Nov 25,Mock Accounting Software,1085.65,
+2025-11-21,6310,Professional fees,Professional fees Nov 25,Sample CPA Group,1146.05,
+2025-11-22,5000,COGS: kettles,COGS: kettles Nov 25,Sample Kettle Works,23389.69,
+2025-11-22,6320-OFF,Office supplies,Office supplies Nov 25,Test Office Mart,642.45,
+2025-11-24,4100,Service revenue,Service revenue Nov 25,Repairs counter,,5659.06
+2025-11-24,6110,Trade shows,Trade shows Nov 25,Fictional Booth Builders,453.19,
+2025-11-24,6210,Utilities,Utilities Nov 25,Sample Water Utility,748.92,
+2025-11-25,5100,Shipping and fulfillment,Shipping and fulfillment Nov 25,Demo Parcel Service,9983.70,
+2025-11-25,6010,Payroll taxes and benefits,Payroll taxes and benefits Nov 25,Example Benefits Plan,3642.20,
+2025-11-26,4000,Product revenue: kettles,Product revenue: kettles Nov 25,Online store batch,,34072.30
+2025-11-26,6330,Travel,Travel Nov 25,Pretend Airlines,1994.24,
+2025-11-28,4010,Product revenue: mugs,Product revenue: mugs Nov 25,Wholesale: Customer C311,,21575.85
+2025-12-01,6010,Payroll taxes and benefits,Payroll taxes and benefits Dec 25,Payroll run taxes,1649.35,
+2025-12-01,6210,Utilities,Utilities Dec 25,Fictional Power and Light,895.13,
+2025-12-01,6310,Professional fees,Professional fees Dec 25,Sample CPA Group,1154.45,
+2025-12-02,5000,COGS: kettles,COGS: kettles Dec 25,Sample Kettle Works,26241.92,
+2025-12-02,6300,Software and subscriptions,Software and subscriptions Dec 25,Mock Accounting Software,1169.76,
+2025-12-04,6010,Payroll taxes and benefits,Payroll taxes and benefits Dec 25,Example Benefits Plan,3822.94,
+2025-12-06,4000,Product revenue: kettles,Product revenue: kettles Dec 25,Wholesale: Customer B204,,44055.51
+2025-12-06,6100-01,Marketing and advertising,Marketing and advertising Dec 25,Pretend Print Shop,4016.33,
+2025-12-08,4100,Service revenue,Service revenue Dec 25,Repairs counter,,5795.67
+2025-12-09,6100-02,Marketing and advertising,Marketing and advertising Dec 25,Sample Ads Network,4659.68,
+2025-12-11,4000,Product revenue: kettles,Product revenue: kettles Dec 25,Online store batch,,35668.18
+2025-12-11,6330,Travel,Travel Dec 25,Pretend Airlines,1630.83,
+2025-12-12,4010,Product revenue: mugs,Product revenue: mugs Dec 25,Wholesale: Customer C311,,24996.31
+2025-12-12,5010,COGS: mugs,COGS: mugs Dec 25,Example Ceramics Co,20598.41,
+2025-12-12,6200,Rent,Rent Dec 25,Example Property Holdings,7725.00,
+2025-12-13,6300,Software and subscriptions,Software and subscriptions Dec 25,Example Cloud Tools,2632.90,
+2025-12-13,6310,Professional fees,Professional fees Dec 25,Mock Legal LLP,874.44,
+2025-12-14,4000,Product revenue: kettles,Product revenue: kettles Dec 25,Wholesale: Customer A017,,39265.43
+2025-12-15,6110,Trade shows,Trade shows Dec 25,Fictional Booth Builders,464.92,
+2025-12-16,5100,Shipping and fulfillment,Shipping and fulfillment Dec 25,Placeholder Freight,9862.70,
+2025-12-16,7000,Interest income,Interest income Dec 25,Example Savings Bank,,115.90
+2025-12-17,4010,Product revenue: mugs,Product revenue: mugs Dec 25,Online store batch,,27984.45
+2025-12-18,4100,Service revenue,Service revenue Dec 25,Service plans: Customer D101,,4417.08
+2025-12-21,5000,COGS: kettles,COGS: kettles Dec 25,Placeholder Metals Ltd,20373.42,
+2025-12-21,5100,Shipping and fulfillment,Shipping and fulfillment Dec 25,Demo Parcel Service,10323.00,
+2025-12-21,6000,Salaries and wages,Salaries and wages Dec 25,Payroll run,28557.96,
+2025-12-21,6330,Travel,Travel Dec 25,Placeholder Hotels,634.76,
+2025-12-22,4100,Service revenue,Service revenue Dec 25,Service plans: Customer E220,,9713.17
+2025-12-22,6210,Utilities,Utilities Dec 25,Sample Water Utility,771.71,
+2025-12-23,6110,Trade shows,Trade shows Dec 25,Demo Trade Fairs,708.86,
+2025-12-23,6320-OFF,Office supplies,Office supplies Dec 25,Test Office Mart,637.41,
+2025-12-24,6100-01,Marketing and advertising,Marketing and advertising Dec 25,Mock Social Platform,3378.95,
+2025-12-26,7100,Interest expense,Interest expense Dec 25,Example Savings Bank,765.53,
+2026-01-01,5010,COGS: mugs,COGS: mugs Jan 26,Example Ceramics Co,12356.80,
+2026-01-01,6100-01,Marketing and advertising,Marketing and advertising Jan 26,Sample Ads Network,3388.81,
+2026-01-02,4100,Service revenue,Service revenue Jan 26,Service plans: Customer E220,,9469.80
+2026-01-02,6110,Trade shows,Trade shows Jan 26,Demo Trade Fairs,742.42,
+2026-01-02,6320-OFF,Office supplies,Office supplies Jan 26,Test Office Mart,776.04,
+2026-01-02,7000,Interest income,Interest income Jan 26,Example Savings Bank,,109.93
+2026-01-03,6110,Trade shows,Trade shows Jan 26,Fictional Booth Builders,503.44,
+2026-01-03,6300,Software and subscriptions,Software and subscriptions Jan 26,Example Cloud Tools,2554.32,
+2026-01-04,5100,Shipping and fulfillment,Shipping and fulfillment Jan 26,Demo Parcel Service,5868.81,
+2026-01-05,6100-01,Marketing and advertising,Marketing and advertising Jan 26,Mock Social Platform,2439.64,
+2026-01-06,4100,Service revenue,Service revenue Jan 26,Repairs counter,,6311.41
+2026-01-06,6310,Professional fees,Professional fees Jan 26,Mock Legal LLP,1029.69,
+2026-01-07,6300,Software and subscriptions,Software and subscriptions Jan 26,Mock Accounting Software,1082.81,
+2026-01-08,4010,Product revenue: mugs,Product revenue: mugs Jan 26,Online store batch,,16752.92
+2026-01-08,6210,Utilities,Utilities Jan 26,Fictional Power and Light,1187.55,
+2026-01-09,6310,Professional fees,Professional fees Jan 26,Sample CPA Group,1294.88,
+2026-01-09,6330,Travel,Travel Jan 26,Placeholder Hotels,556.72,
+2026-01-10,4000,Product revenue: kettles,Product revenue: kettles Jan 26,Wholesale: Customer B204,,24895.11
+2026-01-10,5000,COGS: kettles,COGS: kettles Jan 26,Sample Kettle Works,15168.49,
+2026-01-11,4010,Product revenue: mugs,Product revenue: mugs Jan 26,Wholesale: Customer C311,,14849.14
+2026-01-11,6010,Payroll taxes and benefits,Payroll taxes and benefits Jan 26,Example Benefits Plan,3837.99,
+2026-01-13,6000,Salaries and wages,Salaries and wages Jan 26,Payroll run,29525.49,
+2026-01-16,6200,Rent,Rent Jan 26,Example Property Holdings,7956.75,
+2026-01-18,6330,Travel,Travel Jan 26,Pretend Airlines,1481.00,
+2026-01-18,7100,Interest expense,Interest expense Jan 26,Example Savings Bank,759.50,
+2026-01-19,6100-02,Marketing and advertising,Marketing and advertising Jan 26,Pretend Print Shop,2834.87,
+2026-01-21,6210,Utilities,Utilities Jan 26,Sample Water Utility,959.56,
+2026-01-22,6010,Payroll taxes and benefits,Payroll taxes and benefits Jan 26,Payroll run taxes,1746.91,
+2026-01-24,5100,Shipping and fulfillment,Shipping and fulfillment Jan 26,Placeholder Freight,6197.88,
+2026-01-25,4000,Product revenue: kettles,Product revenue: kettles Jan 26,Online store batch,,21347.88
+2026-01-26,5000,COGS: kettles,COGS: kettles Jan 26,Placeholder Metals Ltd,12657.09,
+2026-01-27,4000,Product revenue: kettles,Product revenue: kettles Jan 26,Wholesale: Customer A017,,24013.21
+2026-01-28,4100,Service revenue,Service revenue Jan 26,Service plans: Customer D101,,4507.85
+2026-02-03,6100-01,Marketing and advertising,Marketing and advertising Feb 26,Mock Social Platform,2297.76,
+2026-02-05,6200,Rent,One-off: CAM reconciliation,Example Property Holdings,3486.82,
+2026-02-06,6300,Software and subscriptions,Software and subscriptions Feb 26,Example Cloud Tools,2721.31,
+2026-02-08,4100,Service revenue,Service revenue Feb 26,Repairs counter,,5397.71
+2026-02-08,6210,Utilities,Utilities Feb 26,Sample Water Utility,875.57,
+2026-02-09,6100-02,Marketing and advertising,Marketing and advertising Feb 26,Sample Ads Network,3148.44,
+2026-02-10,7000,Interest income,Interest income Feb 26,Example Savings Bank,,137.57
+2026-02-11,4000,Product revenue: kettles,Product revenue: kettles Feb 26,Wholesale: Customer B204,,23008.99
+2026-02-11,6300,Software and subscriptions,Software and subscriptions Feb 26,Mock Accounting Software,1194.26,
+2026-02-13,4000,Product revenue: kettles,Product revenue: kettles Feb 26,Wholesale: Customer A017,,22000.94
+2026-02-13,6010,Payroll taxes and benefits,Payroll taxes and benefits Feb 26,Payroll run taxes,2079.41,
+2026-02-13,6320-OFF,Office supplies,Office supplies Feb 26,Test Office Mart,765.09,
+2026-02-14,4010,Product revenue: mugs,Product revenue: mugs Feb 26,Wholesale: Customer C311,,13940.59
+2026-02-14,6310,Professional fees,Professional fees Feb 26,Mock Legal LLP,3690.28,
+2026-02-14,6310,Professional fees,Professional fees Feb 26,Sample CPA Group,5403.96,
+2026-02-15,5100,Shipping and fulfillment,Shipping and fulfillment Feb 26,Demo Parcel Service,5703.73,
+2026-02-15,6330,Travel,Travel Feb 26,Placeholder Hotels,892.39,
+2026-02-15,7100,Interest expense,Interest expense Feb 26,Example Savings Bank,702.34,
+2026-02-17,4100,Service revenue,Service revenue Feb 26,Service plans: Customer D101,,4688.68
+2026-02-17,6110,Trade shows,Trade shows Feb 26,Fictional Booth Builders,482.66,
+2026-02-17,6330,Travel,Travel Feb 26,Pretend Airlines,2227.14,
+2026-02-18,5010,COGS: mugs,COGS: mugs Feb 26,Example Ceramics Co,12028.26,
+2026-02-20,5000,COGS: kettles,COGS: kettles Feb 26,Sample Kettle Works,14529.38,
+2026-02-20,6100-02,Marketing and advertising,Marketing and advertising Feb 26,Pretend Print Shop,2882.43,
+2026-02-21,6000,Salaries and wages,Salaries and wages Feb 26,Payroll run,34572.15,
+2026-02-22,5100,Shipping and fulfillment,Shipping and fulfillment Feb 26,Placeholder Freight,5544.48,
+2026-02-23,4000,Product revenue: kettles,Product revenue: kettles Feb 26,Online store batch,,20082.06
+2026-02-23,4100,Service revenue,Service revenue Feb 26,Service plans: Customer E220,,9720.60
+2026-02-23,5000,COGS: kettles,COGS: kettles Feb 26,Placeholder Metals Ltd,10819.71,
+2026-02-25,4010,Product revenue: mugs,Product revenue: mugs Feb 26,Online store batch,,16759.49
+2026-02-25,6200,Rent,Rent Feb 26,Example Property Holdings,7956.75,
+2026-02-27,6010,Payroll taxes and benefits,Payroll taxes and benefits Feb 26,Example Benefits Plan,4463.39,
+2026-02-27,6210,Utilities,Utilities Feb 26,Fictional Power and Light,992.76,
+2026-02-28,6110,Trade shows,Trade shows Feb 26,Demo Trade Fairs,652.30,
+2026-03-01,4000,Product revenue: kettles,Product revenue: kettles Mar 26,Online store batch,,17945.43
+2026-03-02,5100,Shipping and fulfillment,Shipping and fulfillment Mar 26,Placeholder Freight,5240.48,
+2026-03-02,7100,Interest expense,Interest expense Mar 26,Example Savings Bank,725.85,
+2026-03-03,5000,COGS: kettles,COGS: kettles Mar 26,Sample Kettle Works,11292.78,
+2026-03-03,6100-01,Marketing and advertising,Marketing and advertising Mar 26,Mock Social Platform,2911.74,
+2026-03-03,6330,Travel,Travel Mar 26,Pretend Airlines,1791.75,
+2026-03-04,6330,Travel,Travel Mar 26,Placeholder Hotels,696.51,
+2026-03-07,6100-02,Marketing and advertising,Marketing and advertising Mar 26,Sample Ads Network,3683.43,
+2026-03-09,4010,Product revenue: mugs,Product revenue: mugs Mar 26,Wholesale: Customer C311,,14014.51
+2026-03-10,4100,Service revenue,Service revenue Mar 26,Service plans: Customer E220,,11080.57
+2026-03-11,4100,Service revenue,Service revenue Mar 26,Repairs counter,,6854.86
+2026-03-11,6100-01,Marketing and advertising,Marketing and advertising Mar 26,Pretend Print Shop,3330.14,
+2026-03-12,4000,Product revenue: kettles,Product revenue: kettles Mar 26,Wholesale: Customer A017,,17193.22
+2026-03-12,6010,Payroll taxes and benefits,Payroll taxes and benefits Mar 26,Example Benefits Plan,4286.79,
+2026-03-13,5100,Shipping and fulfillment,Shipping and fulfillment Mar 26,Demo Parcel Service,5385.42,
+2026-03-13,6110,Trade shows,Trade shows Mar 26,Demo Trade Fairs,746.23,
+2026-03-13,6310,Professional fees,One-off: unplanned engagement,Sample CPA Group,2561.78,
+2026-03-14,5010,COGS: mugs,COGS: mugs Mar 26,Example Ceramics Co,12103.94,
+2026-03-14,6210,Utilities,Utilities Mar 26,Fictional Power and Light,889.78,
+2026-03-16,6110,Trade shows,Trade shows Mar 26,Fictional Booth Builders,535.26,
+2026-03-16,6210,Utilities,Utilities Mar 26,Sample Water Utility,756.83,
+2026-03-16,6300,Software and subscriptions,Software and subscriptions Mar 26,Example Cloud Tools,2740.73,
+2026-03-17,4000,Product revenue: kettles,Product revenue: kettles Mar 26,Wholesale: Customer B204,,19332.42
+2026-03-17,6300,Software and subscriptions,Software and subscriptions Mar 26,Mock Accounting Software,1032.11,
+2026-03-18,6310,Professional fees,Professional fees Mar 26,Sample CPA Group,3876.66,
+2026-03-19,4100,Service revenue,Service revenue Mar 26,Service plans: Customer D101,,5628.86
+2026-03-19,6200,Rent,Rent Mar 26,Example Property Holdings,7956.75,
+2026-03-20,6010,Payroll taxes and benefits,Payroll taxes and benefits Mar 26,Payroll run taxes,2199.72,
+2026-03-22,6310,Professional fees,Professional fees Mar 26,Mock Legal LLP,2833.76,
+2026-03-25,6000,Salaries and wages,Salaries and wages Mar 26,Payroll run,34352.14,
+2026-03-25,6320-OFF,Office supplies,Office supplies Mar 26,Test Office Mart,485.42,
+2026-03-25,7000,Interest income,Interest income Mar 26,Example Savings Bank,,106.43
+2026-03-26,4010,Product revenue: mugs,Product revenue: mugs Mar 26,Online store batch,,16468.50
+2026-03-28,5000,COGS: kettles,COGS: kettles Mar 26,Placeholder Metals Ltd,10153.67,
+2026-04-01,6100-01,Marketing and advertising,Marketing and advertising Apr 26,Sample Ads Network,3979.64,
+2026-04-02,5100,Shipping and fulfillment,Shipping and fulfillment Apr 26,Demo Parcel Service,7248.93,
+2026-04-02,6100-02,Marketing and advertising,One-off: campaign overspend,Sample Ads Network,358.56,
+2026-04-02,6100-02,Marketing and advertising,Marketing and advertising Apr 26,Pretend Print Shop,3504.95,
+2026-04-03,4100,Service revenue,Service revenue Apr 26,Service plans: Customer D101,,4288.18
+2026-04-03,6300,Software and subscriptions,Software and subscriptions Apr 26,Example Cloud Tools,2556.61,
+2026-04-03,7100,Interest expense,Interest expense Apr 26,Example Savings Bank,724.59,
+2026-04-05,6010,Payroll taxes and benefits,Payroll taxes and benefits Apr 26,Payroll run taxes,2008.52,
+2026-04-06,6210,Utilities,Utilities Apr 26,Fictional Power and Light,713.17,
+2026-04-06,6300,Software and subscriptions,Software and subscriptions Apr 26,Mock Accounting Software,1177.77,
+2026-04-06,6330,Travel,Travel Apr 26,Pretend Airlines,1385.71,
+2026-04-07,5100,Shipping and fulfillment,Shipping and fulfillment Apr 26,Placeholder Freight,7457.89,
+2026-04-07,6110,Trade shows,Trade shows Apr 26,Demo Trade Fairs,6982.82,
+2026-04-10,5000,COGS: kettles,COGS: kettles Apr 26,Placeholder Metals Ltd,15984.18,
+2026-04-11,4010,Product revenue: mugs,Product revenue: mugs Apr 26,Online store batch,,22054.69
+2026-04-12,6000,Salaries and wages,Salaries and wages Apr 26,Payroll run,34209.78,
+2026-04-13,4100,Service revenue,Service revenue Apr 26,Service plans: Customer E220,,9806.70
+2026-04-13,5010,COGS: mugs,COGS: mugs Apr 26,Example Ceramics Co,15192.42,
+2026-04-14,4000,Product revenue: kettles,Product revenue: kettles Apr 26,Wholesale: Customer B204,,29724.17
+2026-04-14,5000,COGS: kettles,COGS: kettles Apr 26,Sample Kettle Works,19674.25,
+2026-04-14,6100-02,Marketing and advertising,Marketing and advertising Apr 26,Mock Social Platform,3418.37,
+2026-04-15,7000,Interest income,Interest income Apr 26,Example Savings Bank,,126.66
+2026-04-16,6310,Professional fees,Professional fees Apr 26,Sample CPA Group,1337.23,
+2026-04-17,4010,Product revenue: mugs,Product revenue: mugs Apr 26,Wholesale: Customer C311,,16974.12
+2026-04-22,4100,Service revenue,Service revenue Apr 26,Repairs counter,,5788.05
+2026-04-22,6320-OFF,Office supplies,Office supplies Apr 26,Test Office Mart,702.85,
+2026-04-23,4000,Product revenue: kettles,Product revenue: kettles Apr 26,Online store batch,,29700.13
+2026-04-24,6200,Rent,Rent Apr 26,Example Property Holdings,7956.75,
+2026-04-25,6330,Travel,Travel Apr 26,Placeholder Hotels,507.80,
+2026-04-26,6010,Payroll taxes and benefits,Payroll taxes and benefits Apr 26,Example Benefits Plan,4290.97,
+2026-04-26,6110,Trade shows,Trade shows Apr 26,Fictional Booth Builders,4886.27,
+2026-04-26,6310,Professional fees,Professional fees Apr 26,Mock Legal LLP,1044.73,
+2026-04-27,4000,Product revenue: kettles,Product revenue: kettles Apr 26,Wholesale: Customer A017,,30026.74
+2026-04-28,6210,Utilities,Utilities Apr 26,Sample Water Utility,628.56,
+2026-05-01,6210,Utilities,Utilities May 26,Fictional Power and Light,542.35,
+2026-05-02,7000,Interest income,Interest income May 26,Example Savings Bank,,120.28
+2026-05-03,6100-01,Marketing and advertising,Marketing and advertising May 26,Sample Ads Network,3676.63,
+2026-05-03,6110,Trade shows,Trade shows May 26,Demo Trade Fairs,736.40,
+2026-05-04,7100,Interest expense,Interest expense May 26,Example Savings Bank,746.78,
+2026-05-05,4000,Product revenue: kettles,Product revenue: kettles May 26,Wholesale: Customer A017,,26945.41
+2026-05-05,4100,Service revenue,Service revenue May 26,Repairs counter,,4654.47
+2026-05-05,6110,Trade shows,Trade shows May 26,Fictional Booth Builders,492.57,
+2026-05-06,5100,Shipping and fulfillment,Shipping and fulfillment May 26,Placeholder Freight,8079.38,
+2026-05-06,6310,Professional fees,Professional fees May 26,Mock Legal LLP,935.56,
+2026-05-07,6210,Utilities,Utilities May 26,Sample Water Utility,524.88,
+2026-05-09,4100,Service revenue,Service revenue May 26,Service plans: Customer D101,,3881.14
+2026-05-10,4010,Product revenue: mugs,Product revenue: mugs May 26,Online store batch,,15834.24
+2026-05-10,6010,Payroll taxes and benefits,Payroll taxes and benefits May 26,Example Benefits Plan,4620.04,
+2026-05-11,5100,Shipping and fulfillment,Shipping and fulfillment May 26,Demo Parcel Service,8565.31,
+2026-05-11,6300,Software and subscriptions,Software and subscriptions May 26,Example Cloud Tools,2954.85,
+2026-05-13,5000,COGS: kettles,COGS: kettles May 26,Sample Kettle Works,20886.54,
+2026-05-15,4000,Product revenue: kettles,Product revenue: kettles May 26,Online store batch,,24731.07
+2026-05-15,6300,Software and subscriptions,Software and subscriptions May 26,Mock Accounting Software,1080.74,
+2026-05-15,7450,Software - new design tool (miscoded),Design tool seats,Mock Design Suite,1764.68,
+2026-05-16,6100-02,Marketing and advertising,Marketing and advertising May 26,Mock Social Platform,3003.52,
+2026-05-18,4100,Service revenue,Service revenue May 26,Service plans: Customer E220,,8394.11
+2026-05-18,5010,COGS: mugs,COGS: mugs May 26,Example Ceramics Co,14319.38,
+2026-05-19,6200,Rent,Rent May 26,Example Property Holdings,7956.75,
+2026-05-20,6330,Travel,Travel May 26,Placeholder Hotels,930.38,
+2026-05-21,5000,COGS: kettles,COGS: kettles May 26,Placeholder Metals Ltd,16092.50,
+2026-05-21,6010,Payroll taxes and benefits,Payroll taxes and benefits May 26,Payroll run taxes,1918.83,
+2026-05-23,4000,Product revenue: kettles,Product revenue: kettles May 26,Wholesale: Customer B204,,26847.36
+2026-05-24,6320-OFF,Office supplies,Office supplies May 26,Test Office Mart,651.38,
+2026-05-25,6200,Rent,One-off: CAM reconciliation,Example Property Holdings,2708.99,
+2026-05-26,6310,Professional fees,Professional fees May 26,Sample CPA Group,1370.56,
+2026-05-26,6330,Travel,Travel May 26,Pretend Airlines,2259.03,
+2026-05-27,6000,Salaries and wages,Salaries and wages May 26,Payroll run,34211.78,
+2026-05-28,4010,Product revenue: mugs,Product revenue: mugs May 26,Wholesale: Customer C311,,15565.58
+2026-05-28,6100-02,Marketing and advertising,Marketing and advertising May 26,Pretend Print Shop,3129.81,
+2026-06-02,5000,COGS: kettles,COGS: kettles Jun 26,Sample Kettle Works,24920.21,
+2026-06-02,6000,Salaries and wages,Salaries and wages Jun 26,Payroll run,34373.70,
+2026-06-02,6200,Rent,Rent Jun 26,Example Property Holdings,7956.75,
+2026-06-03,6010,Payroll taxes and benefits,Payroll taxes and benefits Jun 26,Example Benefits Plan,4432.25,
+2026-06-03,6100-01,Marketing and advertising,Marketing and advertising Jun 26,Pretend Print Shop,2888.03,
+2026-06-04,5100,Shipping and fulfillment,Shipping and fulfillment Jun 26,Demo Parcel Service,12062.12,
+2026-06-05,4100,Service revenue,Service revenue Jun 26,Service plans: Customer D101,,3818.23
+2026-06-05,6310,Professional fees,Professional fees Jun 26,Sample CPA Group,1163.20,
+2026-06-06,6300,Software and subscriptions,Software and subscriptions Jun 26,Example Cloud Tools,2868.35,
+2026-06-07,6010,Payroll taxes and benefits,Payroll taxes and benefits Jun 26,Payroll run taxes,2121.27,
+2026-06-09,4100,Service revenue,Service revenue Jun 26,Service plans: Customer E220,,8030.01
+2026-06-10,4010,Product revenue: mugs,Product revenue: mugs Jun 26,Wholesale: Customer C311,,28388.75
+2026-06-10,6100-01,Marketing and advertising,Marketing and advertising Jun 26,Mock Social Platform,2770.73,
+2026-06-11,4100,Service revenue,Service revenue Jun 26,Repairs counter,,4860.99
+2026-06-11,6200,Rent,One-off: CAM reconciliation,Example Property Holdings,288.43,
+2026-06-11,6210,Utilities,Utilities Jun 26,Sample Water Utility,587.71,
+2026-06-11,6300,Software and subscriptions,Software and subscriptions Jun 26,Mock Accounting Software,1097.19,
+2026-06-12,4000,Product revenue: kettles,Product revenue: kettles Jun 26,Online store batch,,36075.49
+2026-06-12,4000,Product revenue: kettles,Product revenue: kettles Jun 26,Wholesale: Customer A017,,40674.88
+2026-06-12,5000,COGS: kettles,COGS: kettles Jun 26,Placeholder Metals Ltd,21487.22,
+2026-06-12,6320-OFF,Office supplies,Office supplies Jun 26,Test Office Mart,738.16,
+2026-06-13,6100-01,Marketing and advertising,Marketing and advertising Jun 26,Sample Ads Network,3549.07,
+2026-06-15,7450,Software - new design tool (miscoded),Design tool seats,Mock Design Suite,1790.81,
+2026-06-17,7100,Interest expense,Interest expense Jun 26,Example Savings Bank,695.99,
+2026-06-18,5010,COGS: mugs,COGS: mugs Jun 26,Example Ceramics Co,23170.84,
+2026-06-22,4000,Product revenue: kettles,Product revenue: kettles Jun 26,Wholesale: Customer B204,,41695.88
+2026-06-22,6330,Travel,Travel Jun 26,Pretend Airlines,1783.20,
+2026-06-23,6330,Travel,Travel Jun 26,Placeholder Hotels,763.80,
+2026-06-24,5100,Shipping and fulfillment,Shipping and fulfillment Jun 26,Placeholder Freight,11418.57,
+2026-06-26,6110,Trade shows,Trade shows Jun 26,Demo Trade Fairs,661.01,
+2026-06-26,6310,Professional fees,Professional fees Jun 26,Mock Legal LLP,971.69,
+2026-06-26,7000,Interest income,Interest income Jun 26,Example Savings Bank,,127.43
+2026-06-27,6110,Trade shows,Trade shows Jun 26,Fictional Booth Builders,473.10,
+2026-06-27,6210,Utilities,Utilities Jun 26,Fictional Power and Light,659.12,
+2026-06-28,4010,Product revenue: mugs,Product revenue: mugs Jun 26,Online store batch,,30295.73

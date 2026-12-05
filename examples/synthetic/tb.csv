@@ -1,0 +1,633 @@
+Account,Account Name,Period,Balance
+4000,Product revenue: kettles,2024-01,-53939.69
+4000,Product revenue: kettles,2024-02,-101152.97
+4000,Product revenue: kettles,2024-03,-161998.53
+4000,Product revenue: kettles,2024-04,-225618.40
+4000,Product revenue: kettles,2024-05,-293980.76
+4000,Product revenue: kettles,2024-06,-358227.53
+4000,Product revenue: kettles,2024-07,-423908.19
+4000,Product revenue: kettles,2024-08,-496811.08
+4000,Product revenue: kettles,2024-09,-573838.45
+4000,Product revenue: kettles,2024-10,-656273.57
+4000,Product revenue: kettles,2024-11,-751794.53
+4000,Product revenue: kettles,2024-12,-852124.63
+4000,Product revenue: kettles,2025-01,-61549.09
+4000,Product revenue: kettles,2025-02,-118541.45
+4000,Product revenue: kettles,2025-03,-191446.53
+4000,Product revenue: kettles,2025-04,-263106.12
+4000,Product revenue: kettles,2025-05,-339868.77
+4000,Product revenue: kettles,2025-06,-419729.84
+4000,Product revenue: kettles,2025-07,-499809.94
+4000,Product revenue: kettles,2025-08,-580992.67
+4000,Product revenue: kettles,2025-09,-668031.60
+4000,Product revenue: kettles,2025-10,-764178.91
+4000,Product revenue: kettles,2025-11,-876189.48
+4000,Product revenue: kettles,2025-12,-995178.60
+4000,Product revenue: kettles,2026-01,-70256.20
+4000,Product revenue: kettles,2026-02,-135348.19
+4000,Product revenue: kettles,2026-03,-189819.26
+4000,Product revenue: kettles,2026-04,-279270.30
+4000,Product revenue: kettles,2026-05,-357794.14
+4000,Product revenue: kettles,2026-06,-476240.39
+4010,Product revenue: mugs,2024-01,-28448.45
+4010,Product revenue: mugs,2024-02,-54643.22
+4010,Product revenue: mugs,2024-03,-86285.68
+4010,Product revenue: mugs,2024-04,-119834.34
+4010,Product revenue: mugs,2024-05,-155945.60
+4010,Product revenue: mugs,2024-06,-190263.07
+4010,Product revenue: mugs,2024-07,-224677.35
+4010,Product revenue: mugs,2024-08,-259983.68
+4010,Product revenue: mugs,2024-09,-299271.07
+4010,Product revenue: mugs,2024-10,-339548.99
+4010,Product revenue: mugs,2024-11,-390993.87
+4010,Product revenue: mugs,2024-12,-442023.70
+4010,Product revenue: mugs,2025-01,-31054.24
+4010,Product revenue: mugs,2025-02,-59329.74
+4010,Product revenue: mugs,2025-03,-93423.05
+4010,Product revenue: mugs,2025-04,-129347.55
+4010,Product revenue: mugs,2025-05,-165791.56
+4010,Product revenue: mugs,2025-06,-203427.89
+4010,Product revenue: mugs,2025-07,-241535.32
+4010,Product revenue: mugs,2025-08,-277938.65
+4010,Product revenue: mugs,2025-09,-315897.71
+4010,Product revenue: mugs,2025-10,-362049.68
+4010,Product revenue: mugs,2025-11,-412161.65
+4010,Product revenue: mugs,2025-12,-465142.41
+4010,Product revenue: mugs,2026-01,-31602.06
+4010,Product revenue: mugs,2026-02,-62302.14
+4010,Product revenue: mugs,2026-03,-92785.15
+4010,Product revenue: mugs,2026-04,-131813.96
+4010,Product revenue: mugs,2026-05,-163213.78
+4010,Product revenue: mugs,2026-06,-221898.26
+4100,Service revenue,2024-01,-17963.32
+4100,Service revenue,2024-02,-35067.68
+4100,Service revenue,2024-03,-53982.73
+4100,Service revenue,2024-04,-70905.90
+4100,Service revenue,2024-05,-86505.37
+4100,Service revenue,2024-06,-99740.57
+4100,Service revenue,2024-07,-113358.32
+4100,Service revenue,2024-08,-127022.20
+4100,Service revenue,2024-09,-144291.12
+4100,Service revenue,2024-10,-161839.74
+4100,Service revenue,2024-11,-179048.84
+4100,Service revenue,2024-12,-197691.34
+4100,Service revenue,2025-01,-18405.24
+4100,Service revenue,2025-02,-36580.28
+4100,Service revenue,2025-03,-56392.20
+4100,Service revenue,2025-04,-75741.45
+4100,Service revenue,2025-05,-92901.71
+4100,Service revenue,2025-06,-108834.14
+4100,Service revenue,2025-07,-123080.00
+4100,Service revenue,2025-08,-138400.67
+4100,Service revenue,2025-09,-156791.08
+4100,Service revenue,2025-10,-176074.38
+4100,Service revenue,2025-11,-194920.29
+4100,Service revenue,2025-12,-214846.21
+4100,Service revenue,2026-01,-20289.06
+4100,Service revenue,2026-02,-40096.05
+4100,Service revenue,2026-03,-63660.34
+4100,Service revenue,2026-04,-83543.27
+4100,Service revenue,2026-05,-100472.99
+4100,Service revenue,2026-06,-117182.22
+5000,COGS: kettles,2024-01,21393.28
+5000,COGS: kettles,2024-02,39875.69
+5000,COGS: kettles,2024-03,63545.12
+5000,COGS: kettles,2024-04,88733.79
+5000,COGS: kettles,2024-05,115626.25
+5000,COGS: kettles,2024-06,141163.50
+5000,COGS: kettles,2024-07,167524.91
+5000,COGS: kettles,2024-08,196228.92
+5000,COGS: kettles,2024-09,226437.74
+5000,COGS: kettles,2024-10,258425.72
+5000,COGS: kettles,2024-11,296137.94
+5000,COGS: kettles,2024-12,335627.31
+5000,COGS: kettles,2025-01,24348.53
+5000,COGS: kettles,2025-02,46862.35
+5000,COGS: kettles,2025-03,75786.35
+5000,COGS: kettles,2025-04,103945.52
+5000,COGS: kettles,2025-05,134565.35
+5000,COGS: kettles,2025-06,166189.90
+5000,COGS: kettles,2025-07,198025.40
+5000,COGS: kettles,2025-08,230453.66
+5000,COGS: kettles,2025-09,264485.63
+5000,COGS: kettles,2025-10,302324.51
+5000,COGS: kettles,2025-11,345872.33
+5000,COGS: kettles,2025-12,392487.67
+5000,COGS: kettles,2026-01,27825.58
+5000,COGS: kettles,2026-02,53174.67
+5000,COGS: kettles,2026-03,74621.12
+5000,COGS: kettles,2026-04,110279.55
+5000,COGS: kettles,2026-05,147258.59
+5000,COGS: kettles,2026-06,193666.02
+5010,COGS: mugs,2024-01,11209.59
+5010,COGS: mugs,2024-02,21343.64
+5010,COGS: mugs,2024-03,33778.92
+5010,COGS: mugs,2024-04,46759.86
+5010,COGS: mugs,2024-05,60611.17
+5010,COGS: mugs,2024-06,74297.84
+5010,COGS: mugs,2024-07,87871.74
+5010,COGS: mugs,2024-08,101740.88
+5010,COGS: mugs,2024-09,116976.28
+5010,COGS: mugs,2024-10,132865.19
+5010,COGS: mugs,2024-11,152504.90
+5010,COGS: mugs,2024-12,172566.07
+5010,COGS: mugs,2025-01,12176.71
+5010,COGS: mugs,2025-02,23287.82
+5010,COGS: mugs,2025-03,36822.62
+5010,COGS: mugs,2025-04,50827.32
+5010,COGS: mugs,2025-05,64996.58
+5010,COGS: mugs,2025-06,79528.48
+5010,COGS: mugs,2025-07,94751.82
+5010,COGS: mugs,2025-08,109248.52
+5010,COGS: mugs,2025-09,124096.76
+5010,COGS: mugs,2025-10,142151.12
+5010,COGS: mugs,2025-11,162035.40
+5010,COGS: mugs,2025-12,182633.81
+5010,COGS: mugs,2026-01,12356.80
+5010,COGS: mugs,2026-02,24385.06
+5010,COGS: mugs,2026-03,36489.00
+5010,COGS: mugs,2026-04,51681.42
+5010,COGS: mugs,2026-05,66000.80
+5010,COGS: mugs,2026-06,89171.64
+5100,Shipping and fulfillment,2024-01,9753.53
+5100,Shipping and fulfillment,2024-02,18487.23
+5100,Shipping and fulfillment,2024-03,29124.43
+5100,Shipping and fulfillment,2024-04,40696.88
+5100,Shipping and fulfillment,2024-05,53134.06
+5100,Shipping and fulfillment,2024-06,64974.72
+5100,Shipping and fulfillment,2024-07,77068.07
+5100,Shipping and fulfillment,2024-08,89594.19
+5100,Shipping and fulfillment,2024-09,103218.60
+5100,Shipping and fulfillment,2024-10,117422.18
+5100,Shipping and fulfillment,2024-11,134970.98
+5100,Shipping and fulfillment,2024-12,152642.87
+5100,Shipping and fulfillment,2025-01,11303.41
+5100,Shipping and fulfillment,2025-02,21596.97
+5100,Shipping and fulfillment,2025-03,34304.61
+5100,Shipping and fulfillment,2025-04,47296.21
+5100,Shipping and fulfillment,2025-05,60828.04
+5100,Shipping and fulfillment,2025-06,74961.37
+5100,Shipping and fulfillment,2025-07,89153.75
+5100,Shipping and fulfillment,2025-08,102840.92
+5100,Shipping and fulfillment,2025-09,117082.17
+5100,Shipping and fulfillment,2025-10,133985.77
+5100,Shipping and fulfillment,2025-11,153233.45
+5100,Shipping and fulfillment,2025-12,173419.15
+5100,Shipping and fulfillment,2026-01,12066.69
+5100,Shipping and fulfillment,2026-02,23314.90
+5100,Shipping and fulfillment,2026-03,33940.80
+5100,Shipping and fulfillment,2026-04,48647.62
+5100,Shipping and fulfillment,2026-05,65292.31
+5100,Shipping and fulfillment,2026-06,88773.00
+6000,Salaries and wages,2024-01,22909.27
+6000,Salaries and wages,2024-02,45706.55
+6000,Salaries and wages,2024-03,68364.20
+6000,Salaries and wages,2024-04,90801.05
+6000,Salaries and wages,2024-05,113597.29
+6000,Salaries and wages,2024-06,136366.56
+6000,Salaries and wages,2024-07,159279.74
+6000,Salaries and wages,2024-08,182409.45
+6000,Salaries and wages,2024-09,205308.36
+6000,Salaries and wages,2024-10,228303.34
+6000,Salaries and wages,2024-11,251099.18
+6000,Salaries and wages,2024-12,273519.30
+6000,Salaries and wages,2025-01,28220.85
+6000,Salaries and wages,2025-02,56153.70
+6000,Salaries and wages,2025-03,85007.78
+6000,Salaries and wages,2025-04,113519.21
+6000,Salaries and wages,2025-05,141688.09
+6000,Salaries and wages,2025-06,169925.71
+6000,Salaries and wages,2025-07,198203.52
+6000,Salaries and wages,2025-08,226640.33
+6000,Salaries and wages,2025-09,255315.13
+6000,Salaries and wages,2025-10,284010.06
+6000,Salaries and wages,2025-11,312286.34
+6000,Salaries and wages,2025-12,340844.30
+6000,Salaries and wages,2026-01,29525.49
+6000,Salaries and wages,2026-02,64097.64
+6000,Salaries and wages,2026-03,98449.78
+6000,Salaries and wages,2026-04,132659.56
+6000,Salaries and wages,2026-05,166871.34
+6000,Salaries and wages,2026-06,201245.04
+6010,Payroll taxes and benefits,2024-01,4399.74
+6010,Payroll taxes and benefits,2024-02,8741.83
+6010,Payroll taxes and benefits,2024-03,12998.54
+6010,Payroll taxes and benefits,2024-04,17269.65
+6010,Payroll taxes and benefits,2024-05,21591.01
+6010,Payroll taxes and benefits,2024-06,25929.02
+6010,Payroll taxes and benefits,2024-07,30310.05
+6010,Payroll taxes and benefits,2024-08,34720.91
+6010,Payroll taxes and benefits,2024-09,39086.68
+6010,Payroll taxes and benefits,2024-10,43445.79
+6010,Payroll taxes and benefits,2024-11,47810.15
+6010,Payroll taxes and benefits,2024-12,52066.01
+6010,Payroll taxes and benefits,2025-01,5359.99
+6010,Payroll taxes and benefits,2025-02,10651.47
+6010,Payroll taxes and benefits,2025-03,16079.38
+6010,Payroll taxes and benefits,2025-04,21473.81
+6010,Payroll taxes and benefits,2025-05,26843.89
+6010,Payroll taxes and benefits,2025-06,32238.30
+6010,Payroll taxes and benefits,2025-07,37561.09
+6010,Payroll taxes and benefits,2025-08,43008.72
+6010,Payroll taxes and benefits,2025-09,48522.55
+6010,Payroll taxes and benefits,2025-10,53945.53
+6010,Payroll taxes and benefits,2025-11,59348.61
+6010,Payroll taxes and benefits,2025-12,64820.90
+6010,Payroll taxes and benefits,2026-01,5584.90
+6010,Payroll taxes and benefits,2026-02,12127.70
+6010,Payroll taxes and benefits,2026-03,18614.21
+6010,Payroll taxes and benefits,2026-04,24913.70
+6010,Payroll taxes and benefits,2026-05,31452.57
+6010,Payroll taxes and benefits,2026-06,38006.09
+6100-01,Marketing and advertising,2024-01,5488.03
+6100-01,Marketing and advertising,2024-02,7739.13
+6100-01,Marketing and advertising,2024-03,16154.65
+6100-01,Marketing and advertising,2024-04,19491.38
+6100-01,Marketing and advertising,2024-05,19491.38
+6100-01,Marketing and advertising,2024-06,22297.40
+6100-01,Marketing and advertising,2024-07,24567.20
+6100-01,Marketing and advertising,2024-08,26825.83
+6100-01,Marketing and advertising,2024-09,33942.25
+6100-01,Marketing and advertising,2024-10,37024.66
+6100-01,Marketing and advertising,2024-11,45940.33
+6100-01,Marketing and advertising,2024-12,54199.56
+6100-01,Marketing and advertising,2025-01,2310.82
+6100-01,Marketing and advertising,2025-02,5235.51
+6100-01,Marketing and advertising,2025-03,7966.73
+6100-01,Marketing and advertising,2025-04,13859.61
+6100-01,Marketing and advertising,2025-05,19755.73
+6100-01,Marketing and advertising,2025-06,25156.07
+6100-01,Marketing and advertising,2025-07,30885.68
+6100-01,Marketing and advertising,2025-08,36140.09
+6100-01,Marketing and advertising,2025-09,45952.05
+6100-01,Marketing and advertising,2025-10,54308.56
+6100-01,Marketing and advertising,2025-11,58355.80
+6100-01,Marketing and advertising,2025-12,65751.08
+6100-01,Marketing and advertising,2026-01,5828.45
+6100-01,Marketing and advertising,2026-02,8126.21
+6100-01,Marketing and advertising,2026-03,14368.09
+6100-01,Marketing and advertising,2026-04,18347.73
+6100-01,Marketing and advertising,2026-05,22024.36
+6100-01,Marketing and advertising,2026-06,31232.19
+6100-02,Marketing and advertising,2024-01,2385.23
+6100-02,Marketing and advertising,2024-02,7827.41
+6100-02,Marketing and advertising,2024-03,7827.41
+6100-02,Marketing and advertising,2024-04,13382.41
+6100-02,Marketing and advertising,2024-05,22182.50
+6100-02,Marketing and advertising,2024-06,27941.32
+6100-02,Marketing and advertising,2024-07,33465.66
+6100-02,Marketing and advertising,2024-08,39418.39
+6100-02,Marketing and advertising,2024-09,42451.60
+6100-02,Marketing and advertising,2024-10,49633.48
+6100-02,Marketing and advertising,2024-11,53561.09
+6100-02,Marketing and advertising,2024-12,56726.13
+6100-02,Marketing and advertising,2025-01,5138.05
+6100-02,Marketing and advertising,2025-02,9873.04
+6100-02,Marketing and advertising,2025-03,16104.45
+6100-02,Marketing and advertising,2025-04,19891.20
+6100-02,Marketing and advertising,2025-05,22870.52
+6100-02,Marketing and advertising,2025-06,26413.51
+6100-02,Marketing and advertising,2025-07,28836.92
+6100-02,Marketing and advertising,2025-08,32171.52
+6100-02,Marketing and advertising,2025-09,32171.52
+6100-02,Marketing and advertising,2025-10,35593.08
+6100-02,Marketing and advertising,2025-11,45447.75
+6100-02,Marketing and advertising,2025-12,50107.43
+6100-02,Marketing and advertising,2026-01,2834.87
+6100-02,Marketing and advertising,2026-02,8865.74
+6100-02,Marketing and advertising,2026-03,12549.17
+6100-02,Marketing and advertising,2026-04,19831.05
+6100-02,Marketing and advertising,2026-05,25964.38
+6100-02,Marketing and advertising,2026-06,25964.38
+6110,Trade shows,2024-01,1343.29
+6110,Trade shows,2024-02,2445.10
+6110,Trade shows,2024-03,14712.40
+6110,Trade shows,2024-04,16074.89
+6110,Trade shows,2024-05,17298.46
+6110,Trade shows,2024-06,18448.59
+6110,Trade shows,2024-07,19699.32
+6110,Trade shows,2024-08,20801.91
+6110,Trade shows,2024-09,36203.03
+6110,Trade shows,2024-10,37277.57
+6110,Trade shows,2024-11,38425.47
+6110,Trade shows,2024-12,39614.26
+6110,Trade shows,2025-01,1166.07
+6110,Trade shows,2025-02,2499.58
+6110,Trade shows,2025-03,14364.12
+6110,Trade shows,2025-04,15571.03
+6110,Trade shows,2025-05,16916.40
+6110,Trade shows,2025-06,18109.29
+6110,Trade shows,2025-07,19165.47
+6110,Trade shows,2025-08,20300.59
+6110,Trade shows,2025-09,34008.31
+6110,Trade shows,2025-10,35211.99
+6110,Trade shows,2025-11,36359.29
+6110,Trade shows,2025-12,37533.07
+6110,Trade shows,2026-01,1245.86
+6110,Trade shows,2026-02,2380.82
+6110,Trade shows,2026-03,3662.31
+6110,Trade shows,2026-04,15531.40
+6110,Trade shows,2026-05,16760.37
+6110,Trade shows,2026-06,17894.48
+6200,Rent,2024-01,7500.00
+6200,Rent,2024-02,15000.00
+6200,Rent,2024-03,22500.00
+6200,Rent,2024-04,30000.00
+6200,Rent,2024-05,37500.00
+6200,Rent,2024-06,45000.00
+6200,Rent,2024-07,52500.00
+6200,Rent,2024-08,60000.00
+6200,Rent,2024-09,67500.00
+6200,Rent,2024-10,75000.00
+6200,Rent,2024-11,82500.00
+6200,Rent,2024-12,90000.00
+6200,Rent,2025-01,7725.00
+6200,Rent,2025-02,15450.00
+6200,Rent,2025-03,23175.00
+6200,Rent,2025-04,30900.00
+6200,Rent,2025-05,38625.00
+6200,Rent,2025-06,46350.00
+6200,Rent,2025-07,54075.00
+6200,Rent,2025-08,61800.00
+6200,Rent,2025-09,69525.00
+6200,Rent,2025-10,77250.00
+6200,Rent,2025-11,84975.00
+6200,Rent,2025-12,92700.00
+6200,Rent,2026-01,7956.75
+6200,Rent,2026-02,19400.32
+6200,Rent,2026-03,27357.07
+6200,Rent,2026-04,35313.82
+6200,Rent,2026-05,45979.56
+6200,Rent,2026-06,54224.74
+6210,Utilities,2024-01,2024.39
+6210,Utilities,2024-02,4039.49
+6210,Utilities,2024-03,5612.19
+6210,Utilities,2024-04,6779.63
+6210,Utilities,2024-05,7918.33
+6210,Utilities,2024-06,9133.47
+6210,Utilities,2024-07,10615.63
+6210,Utilities,2024-08,12180.12
+6210,Utilities,2024-09,13428.87
+6210,Utilities,2024-10,14612.88
+6210,Utilities,2024-11,16102.67
+6210,Utilities,2024-12,17739.96
+6210,Utilities,2025-01,1813.26
+6210,Utilities,2025-02,3671.48
+6210,Utilities,2025-03,5221.03
+6210,Utilities,2025-04,6431.25
+6210,Utilities,2025-05,7685.54
+6210,Utilities,2025-06,8987.44
+6210,Utilities,2025-07,10424.44
+6210,Utilities,2025-08,11950.73
+6210,Utilities,2025-09,13381.33
+6210,Utilities,2025-10,14633.76
+6210,Utilities,2025-11,16137.74
+6210,Utilities,2025-12,17804.58
+6210,Utilities,2026-01,2147.11
+6210,Utilities,2026-02,4015.44
+6210,Utilities,2026-03,5662.05
+6210,Utilities,2026-04,7003.78
+6210,Utilities,2026-05,8071.01
+6210,Utilities,2026-06,9317.84
+6300,Software and subscriptions,2024-01,2592.54
+6300,Software and subscriptions,2024-02,5318.70
+6300,Software and subscriptions,2024-03,8166.06
+6300,Software and subscriptions,2024-04,10965.58
+6300,Software and subscriptions,2024-05,13754.25
+6300,Software and subscriptions,2024-06,16533.10
+6300,Software and subscriptions,2024-07,19236.79
+6300,Software and subscriptions,2024-08,22099.10
+6300,Software and subscriptions,2024-09,24870.20
+6300,Software and subscriptions,2024-10,27869.56
+6300,Software and subscriptions,2024-11,30924.58
+6300,Software and subscriptions,2024-12,33931.92
+6300,Software and subscriptions,2025-01,3111.34
+6300,Software and subscriptions,2025-02,6198.07
+6300,Software and subscriptions,2025-03,9337.87
+6300,Software and subscriptions,2025-04,12500.87
+6300,Software and subscriptions,2025-05,15822.57
+6300,Software and subscriptions,2025-06,19138.29
+6300,Software and subscriptions,2025-07,22608.37
+6300,Software and subscriptions,2025-08,26013.01
+6300,Software and subscriptions,2025-09,29657.17
+6300,Software and subscriptions,2025-10,33255.22
+6300,Software and subscriptions,2025-11,36909.64
+6300,Software and subscriptions,2025-12,40712.30
+6300,Software and subscriptions,2026-01,3637.13
+6300,Software and subscriptions,2026-02,7552.70
+6300,Software and subscriptions,2026-03,11325.54
+6300,Software and subscriptions,2026-04,15059.92
+6300,Software and subscriptions,2026-05,19095.51
+6300,Software and subscriptions,2026-06,23061.05
+6310,Professional fees,2024-01,2256.11
+6310,Professional fees,2024-02,10733.18
+6310,Professional fees,2024-03,16495.05
+6310,Professional fees,2024-04,18731.54
+6310,Professional fees,2024-05,20986.77
+6310,Professional fees,2024-06,23085.78
+6310,Professional fees,2024-07,25101.85
+6310,Professional fees,2024-08,27095.95
+6310,Professional fees,2024-09,29202.14
+6310,Professional fees,2024-10,31273.03
+6310,Professional fees,2024-11,33456.02
+6310,Professional fees,2024-12,35667.69
+6310,Professional fees,2025-01,1906.31
+6310,Professional fees,2025-02,10273.37
+6310,Professional fees,2025-03,17132.23
+6310,Professional fees,2025-04,18969.42
+6310,Professional fees,2025-05,21125.45
+6310,Professional fees,2025-06,23258.69
+6310,Professional fees,2025-07,25098.60
+6310,Professional fees,2025-08,27203.66
+6310,Professional fees,2025-09,29362.62
+6310,Professional fees,2025-10,31576.13
+6310,Professional fees,2025-11,33670.00
+6310,Professional fees,2025-12,35698.89
+6310,Professional fees,2026-01,2324.57
+6310,Professional fees,2026-02,11418.81
+6310,Professional fees,2026-03,20691.01
+6310,Professional fees,2026-04,23072.97
+6310,Professional fees,2026-05,25379.09
+6310,Professional fees,2026-06,27513.98
+6320-OFF,Office supplies,2024-01,673.96
+6320-OFF,Office supplies,2024-02,1488.64
+6320-OFF,Office supplies,2024-03,2224.41
+6320-OFF,Office supplies,2024-04,2594.11
+6320-OFF,Office supplies,2024-05,3207.64
+6320-OFF,Office supplies,2024-06,3880.10
+6320-OFF,Office supplies,2024-07,4682.06
+6320-OFF,Office supplies,2024-08,5443.10
+6320-OFF,Office supplies,2024-09,6132.79
+6320-OFF,Office supplies,2024-10,6873.38
+6320-OFF,Office supplies,2024-11,7234.31
+6320-OFF,Office supplies,2024-12,7920.20
+6320-OFF,Office supplies,2025-01,803.78
+6320-OFF,Office supplies,2025-02,1499.84
+6320-OFF,Office supplies,2025-03,2409.77
+6320-OFF,Office supplies,2025-04,2988.37
+6320-OFF,Office supplies,2025-05,3729.12
+6320-OFF,Office supplies,2025-06,4449.76
+6320-OFF,Office supplies,2025-07,5148.47
+6320-OFF,Office supplies,2025-08,5766.67
+6320-OFF,Office supplies,2025-09,6375.96
+6320-OFF,Office supplies,2025-10,7186.24
+6320-OFF,Office supplies,2025-11,7828.69
+6320-OFF,Office supplies,2025-12,8466.10
+6320-OFF,Office supplies,2026-01,776.04
+6320-OFF,Office supplies,2026-02,1541.13
+6320-OFF,Office supplies,2026-03,2026.55
+6320-OFF,Office supplies,2026-04,2729.40
+6320-OFF,Office supplies,2026-05,3380.78
+6320-OFF,Office supplies,2026-06,4118.94
+6330,Travel,2024-01,2486.21
+6330,Travel,2024-02,4965.49
+6330,Travel,2024-03,6997.11
+6330,Travel,2024-04,9576.97
+6330,Travel,2024-05,10956.06
+6330,Travel,2024-06,13821.11
+6330,Travel,2024-07,16084.01
+6330,Travel,2024-08,18395.66
+6330,Travel,2024-09,20627.19
+6330,Travel,2024-10,22542.58
+6330,Travel,2024-11,25223.33
+6330,Travel,2024-12,27676.58
+6330,Travel,2025-01,2404.98
+6330,Travel,2025-02,4559.36
+6330,Travel,2025-03,7540.84
+6330,Travel,2025-04,9492.98
+6330,Travel,2025-05,12029.23
+6330,Travel,2025-06,14046.16
+6330,Travel,2025-07,17016.34
+6330,Travel,2025-08,19563.79
+6330,Travel,2025-09,21724.13
+6330,Travel,2025-10,23867.41
+6330,Travel,2025-11,26712.14
+6330,Travel,2025-12,28977.73
+6330,Travel,2026-01,2037.72
+6330,Travel,2026-02,5157.25
+6330,Travel,2026-03,7645.51
+6330,Travel,2026-04,9539.02
+6330,Travel,2026-05,12728.43
+6330,Travel,2026-06,15275.43
+7000,Interest income,2024-01,-105.95
+7000,Interest income,2024-02,-234.75
+7000,Interest income,2024-03,-370.35
+7000,Interest income,2024-04,-508.87
+7000,Interest income,2024-05,-602.53
+7000,Interest income,2024-06,-724.92
+7000,Interest income,2024-07,-837.94
+7000,Interest income,2024-08,-955.67
+7000,Interest income,2024-09,-1067.27
+7000,Interest income,2024-10,-1192.25
+7000,Interest income,2024-11,-1311.54
+7000,Interest income,2024-12,-1451.19
+7000,Interest income,2025-01,-112.98
+7000,Interest income,2025-02,-222.94
+7000,Interest income,2025-03,-343.92
+7000,Interest income,2025-04,-477.67
+7000,Interest income,2025-05,-594.71
+7000,Interest income,2025-06,-709.42
+7000,Interest income,2025-07,-826.47
+7000,Interest income,2025-08,-942.75
+7000,Interest income,2025-09,-1040.82
+7000,Interest income,2025-10,-1160.74
+7000,Interest income,2025-11,-1268.21
+7000,Interest income,2025-12,-1384.11
+7000,Interest income,2026-01,-109.93
+7000,Interest income,2026-02,-247.50
+7000,Interest income,2026-03,-353.93
+7000,Interest income,2026-04,-480.59
+7000,Interest income,2026-05,-600.87
+7000,Interest income,2026-06,-728.30
+7100,Interest expense,2024-01,962.83
+7100,Interest expense,2024-02,1889.91
+7100,Interest expense,2024-03,2820.67
+7100,Interest expense,2024-04,3729.80
+7100,Interest expense,2024-05,4638.50
+7100,Interest expense,2024-06,5571.88
+7100,Interest expense,2024-07,6442.91
+7100,Interest expense,2024-08,7328.64
+7100,Interest expense,2024-09,8188.20
+7100,Interest expense,2024-10,9076.40
+7100,Interest expense,2024-11,9905.70
+7100,Interest expense,2024-12,10750.78
+7100,Interest expense,2025-01,846.38
+7100,Interest expense,2025-02,1674.04
+7100,Interest expense,2025-03,2512.31
+7100,Interest expense,2025-04,3319.64
+7100,Interest expense,2025-05,4118.05
+7100,Interest expense,2025-06,4905.34
+7100,Interest expense,2025-07,5687.07
+7100,Interest expense,2025-08,6498.58
+7100,Interest expense,2025-09,7283.54
+7100,Interest expense,2025-10,8051.18
+7100,Interest expense,2025-11,8789.66
+7100,Interest expense,2025-12,9555.19
+7100,Interest expense,2026-01,759.50
+7100,Interest expense,2026-02,1461.84
+7100,Interest expense,2026-03,2187.69
+7100,Interest expense,2026-04,2912.28
+7100,Interest expense,2026-05,3659.06
+7100,Interest expense,2026-06,4355.05
+7450,Software - new design tool (miscoded),2026-05,1764.68
+7450,Software - new design tool (miscoded),2026-06,3555.49
+1000,Operating cash,2024-01,50000.00
+2000,Accounts payable,2024-01,-18000.00
+1000,Operating cash,2024-02,50000.00
+2000,Accounts payable,2024-02,-18000.00
+1000,Operating cash,2024-03,50000.00
+2000,Accounts payable,2024-03,-18000.00
+1000,Operating cash,2024-04,50000.00
+2000,Accounts payable,2024-04,-18000.00
+1000,Operating cash,2024-05,50000.00
+2000,Accounts payable,2024-05,-18000.00
+1000,Operating cash,2024-06,50000.00
+2000,Accounts payable,2024-06,-18000.00
+1000,Operating cash,2024-07,50000.00
+2000,Accounts payable,2024-07,-18000.00
+1000,Operating cash,2024-08,50000.00
+2000,Accounts payable,2024-08,-18000.00
+1000,Operating cash,2024-09,50000.00
+2000,Accounts payable,2024-09,-18000.00
+1000,Operating cash,2024-10,50000.00
+2000,Accounts payable,2024-10,-18000.00
+1000,Operating cash,2024-11,50000.00
+2000,Accounts payable,2024-11,-18000.00
+1000,Operating cash,2024-12,50000.00
+2000,Accounts payable,2024-12,-18000.00
+1000,Operating cash,2025-01,50000.00
+2000,Accounts payable,2025-01,-18000.00
+1000,Operating cash,2025-02,50000.00
+2000,Accounts payable,2025-02,-18000.00
+1000,Operating cash,2025-03,50000.00
+2000,Accounts payable,2025-03,-18000.00
+1000,Operating cash,2025-04,50000.00
+2000,Accounts payable,2025-04,-18000.00
+1000,Operating cash,2025-05,50000.00
+2000,Accounts payable,2025-05,-18000.00
+1000,Operating cash,2025-06,50000.00
+2000,Accounts payable,2025-06,-18000.00
+1000,Operating cash,2025-07,50000.00
+2000,Accounts payable,2025-07,-18000.00
+1000,Operating cash,2025-08,50000.00
+2000,Accounts payable,2025-08,-18000.00
+1000,Operating cash,2025-09,50000.00
+2000,Accounts payable,2025-09,-18000.00
+1000,Operating cash,2025-10,50000.00
+2000,Accounts payable,2025-10,-18000.00
+1000,Operating cash,2025-11,50000.00
+2000,Accounts payable,2025-11,-18000.00
+1000,Operating cash,2025-12,50000.00
+2000,Accounts payable,2025-12,-18000.00
+1000,Operating cash,2026-01,50000.00
+2000,Accounts payable,2026-01,-18000.00
+1000,Operating cash,2026-02,50000.00
+2000,Accounts payable,2026-02,-18000.00
+1000,Operating cash,2026-03,50000.00
+2000,Accounts payable,2026-03,-18000.00
+1000,Operating cash,2026-04,50000.00
+2000,Accounts payable,2026-04,-18000.00
+1000,Operating cash,2026-05,50000.00
+2000,Accounts payable,2026-05,-18000.00
+1000,Operating cash,2026-06,50000.00
+2000,Accounts payable,2026-06,-18000.00

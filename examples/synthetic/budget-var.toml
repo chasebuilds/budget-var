@@ -1,0 +1,62 @@
+# budget-var config for the synthetic example company (fictional).
+[company]
+name = "Larkspur Sample Supply Co. (fictional)"
+fiscal_year_start_month = 1
+
+[input]
+# GL and trial balance amounts are debit-positive (revenue shows as credits).
+sign_convention = "debit_positive"
+tb_mode = "ytd_balance"
+
+# Columns are auto-detected; name them here when a header is unusual.
+[columns.gl]
+date = "Posting Date"
+
+# Source codes that are not chart accounts. Exact, then longest prefix, then regex.
+[[mapping]]
+match = "regex"
+pattern = '^6100-\d{2}$'
+account = "6100"
+
+[[mapping]]
+match = "prefix"
+pattern = "6320-"
+account = "6320"
+
+# Balance-sheet ranges in the trial balance are dropped on purpose.
+[[mapping]]
+match = "prefix"
+pattern = "1"
+account = "@ignore"
+
+[[mapping]]
+match = "prefix"
+pattern = "2"
+account = "@ignore"
+
+# Uncomment to fix the miscoded software account that the unmapped report finds:
+# [[mapping]]
+# match = "exact"
+# pattern = "7450"
+# account = "6300"
+
+[materiality]
+pct = 10
+abs = 1000
+mode = "and"
+
+[materiality.groups."Marketing"]
+pct = 12
+abs = 1500
+
+[materiality.groups."Payroll"]
+pct = 5
+abs = 2000
+
+[forecast]
+holdout = 6
+season_length = 12
+methods = ["naive", "run_rate", "seasonal_naive", "ses", "holt_winters"]
+
+[commentary]
+top_contributors = 2
